@@ -3,7 +3,7 @@
 Tokens are fetched with ONEMAP_EMAIL / ONEMAP_PASSWORD and cached in state/ (never
 printed, never in traces). The REST token lasts 3 days and does not auto-renew,
 so it is refreshed shortly before expiry. Every successful response is cached on
-disk under cache/onemap/, so evaluation and grading can replay without an account
+disk under cache/onemap/, so evaluation and replay runs work without an account
 (and OneMap's "date at most one month ahead" rule cannot break old runs).
 """
 from __future__ import annotations

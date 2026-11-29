@@ -2,7 +2,7 @@
 
 Run:  RAW_DATA_DIR=<folder with the portal exports> python -m rental_agent.data.snapshot
 
-Inputs (read-only; the raw exports are not part of the repo or the submission):
+Inputs (read-only; the raw exports are not part of the repo):
   data/raw/srx-*/srx_det.jsonl       full SRX crawl (scripts/crawler_srx.js): every residential rental
   $RAW_DATA_DIR/inbox/srx_all.txt    older SRX search export (used only when no full crawl exists)
   $RAW_DATA_DIR/inbox/pg_cards.txt   PropertyGuru search cards (+ agent names, used for redaction)

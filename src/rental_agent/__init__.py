@@ -1,4 +1,4 @@
-"""Singapore rental agent (CA6123 group project).
+"""Singapore rental agent.
 
 Package layout:
     contracts      shared data models every module exchanges (see 01-共享契约.md)

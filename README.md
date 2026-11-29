@@ -1,7 +1,5 @@
 # Lumen — an agentic rental assistant for Singapore
 
-CA6123 *Agentic AI and Applications* group project.
-
 For students who come to Singapore to study, finding a place to rent is usually the first problem after
 landing: listings are spread over several sites, many "whole units" turn out to be rooms, commute times
 depend on the MRT network rather than distance, and contacting agents means sharing personal details.
@@ -9,8 +7,7 @@ Lumen takes one sentence ("I study at one-north, whole 1-bedroom, max 2,600, mov
 asks only for what is missing, and returns a ranked shortlist in which every reason points to its source.
 It drafts viewing requests, and nothing leaves the system before the user approves it.
 
-The design, the agent workflow and the division of work are explained in
-`docs/CA6123-rental-agent-project-explanation.pdf` (in Chinese). This README covers how to run the code.
+This README covers how to run the code.
 
 ## The agentic cycle in this code
 

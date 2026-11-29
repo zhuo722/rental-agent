@@ -1,7 +1,7 @@
 [project]
 name = "rental-agent"
 version = "0.1.0"
-description = "CA6123 group project: a multi-agent Singapore rental assistant (Google ADK + Gemini)"
+description = "A multi-agent Singapore rental assistant (Google ADK, Gemini or DeepSeek)"
 requires-python = ">=3.11"
 dependencies = [
     "google-adk",

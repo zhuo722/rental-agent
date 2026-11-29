@@ -3,7 +3,7 @@
 This is the fallback and bulk estimator. Real routes come from OneMap; this module
 is used when OneMap is down or rate-limited, to pre-filter every listing cheaply
 before calling OneMap for the shortlist, and to run without any account (replay /
-grading). The network is a graph, so any destination works.
+evaluation). The network is a graph, so any destination works.
 
 Time model:
     walk in  = straight-line metres x 1.25 / 80 m per min  (min 1)
