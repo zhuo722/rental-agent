@@ -1,0 +1,1 @@
+{"task": "rag_plan:v1", "model": "gemini-3.5-flash-lite", "text": "{\"queries\": [\"Singapore tenancy agreement early termination penalty\", \"break lease fee Singapore rental\"]}", "parsed": {"queries": ["Singapore tenancy agreement early termination penalty", "break lease fee Singapore rental"]}, "tokens_in": 32, "tokens_out": 18}

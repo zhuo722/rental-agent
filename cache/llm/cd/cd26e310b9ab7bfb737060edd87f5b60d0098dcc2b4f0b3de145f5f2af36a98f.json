@@ -1,0 +1,1 @@
+{"task": "rag_answer:v1", "model": "gemini-3.5-flash-lite", "text": "{\n  \"sentences\": [\n    {\n      \"text\": \"私人住宅的最短租期是连续 3 个月，短于 3 个月的出租违反 URA 规定。\",\n      \"cite\": [1]\n    }\n  ],\n  \"abstain\": false\n}", "parsed": {"sentences": [{"text": "私人住宅的最短租期是连续 3 个月，短于 3 个月的出租违反 URA 规定。", "cite": [1]}], "abstain": false, "ask_who": ""}, "tokens_in": 341, "tokens_out": 65}

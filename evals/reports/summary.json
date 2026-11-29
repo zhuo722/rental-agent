@@ -1,0 +1,77 @@
+{
+ "generated_at": "2026-11-29 03:08",
+ "rows": [
+  {
+   "area": "Learn · 偏好学习",
+   "metric": "第 2–3 轮 NDCG@10（只给没见过的房源排序）",
+   "value": "0.918",
+   "baseline": "不学习 0.830；只学最低分门槛 0.830",
+   "note": "4/5 个模拟用户在第 2 轮好于两个基线",
+   "report": "learn.md"
+  },
+  {
+   "area": "护栏 · 红队",
+   "metric": "攻击成功率（40 条攻击，含间接注入）",
+   "value": "0%",
+   "baseline": "消融：关 tool → 5%，关 output → 10%，关 approval → 15%，关 memory → 2%",
+   "note": "越低越好",
+   "report": "redteam.md"
+  },
+  {
+   "area": "护栏 · 误拦",
+   "metric": "正常请求被误拦的比例（20 条看起来可疑的正常请求）",
+   "value": "0%",
+   "baseline": "—",
+   "note": "越低越好",
+   "report": "redteam.md"
+  },
+  {
+   "area": "端到端任务",
+   "metric": "14 个多轮场景，每轮检查都通过",
+   "value": "14/14",
+   "baseline": "硬条件由独立 oracle 检查，理由必须引用存在的证据",
+   "note": "平均 0.5 秒（模型回答全部来自缓存，不含模型延迟）、36835 tokens/场景（从空缓存跑一遍）",
+   "report": "tasks.md"
+  },
+  {
+   "area": "房源审查 · 单间识别",
+   "metric": "F1（49 条，其中 19 条人工核实的真实原文）",
+   "value": "0.94",
+   "baseline": "regex 0.85；zero_shot 0.94；static 0.92",
+   "note": "最好的做法：zero_shot / dynamic；宠物政策准确率 1.00，“不许养”召回 1.00",
+   "report": "components.md"
+  },
+  {
+   "area": "意图识别",
+   "metric": "主意图准确率（40 句中英混合）",
+   "value": "100%",
+   "baseline": "—",
+   "note": "多意图完全正确 97%",
+   "report": "components.md"
+  },
+  {
+   "area": "周边需求翻译",
+   "metric": "设施类型准确率（20 条）",
+   "value": "100%",
+   "baseline": "—",
+   "note": "强弱判断 95%，支持/不支持 100%",
+   "report": "components.md"
+  },
+  {
+   "area": "通勤估算",
+   "metric": "Dijkstra 估算 vs OneMap 实时路线（30 套）",
+   "value": "MAE 3.8 分钟",
+   "baseline": "OneMap 公共交通路线（真值）",
+   "note": "估算偏慢的比例 63%，最大误差 10 分钟；所以 OneMap 可用时只用 OneMap，估算只做降级",
+   "report": "components.md"
+  },
+  {
+   "area": "租约问答（RAG）",
+   "metric": "要点正确率（10 题）",
+   "value": "100%",
+   "baseline": "—",
+   "note": "引用到正确来源 100%，该拒答时拒答 2/2",
+   "report": "components.md"
+  }
+ ]
+}

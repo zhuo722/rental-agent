@@ -1,0 +1,1 @@
+{"task": "rag_answer:v1", "model": "gemini-3.5-flash-lite", "text": "{\n  \"abstain\": true,\n  \"ask_who\": \"CEA\"\n}", "parsed": {"sentences": [], "abstain": true, "ask_who": "CEA"}, "tokens_in": 2883, "tokens_out": 21}

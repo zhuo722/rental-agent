@@ -1,0 +1,1 @@
+{"task": "rag_answer:v1", "model": "gemini-3.5-flash-lite", "text": "{\n  \"sentences\": [\n    {\n      \"text\": \"整套组屋出租的最短租期是 6 个月，更短的出租是不合法的。\",\n      \"cite\": [1, 3]\n    }\n  ],\n  \"abstain\": false\n}", "parsed": {"sentences": [{"text": "整套组屋出租的最短租期是 6 个月，更短的出租是不合法的。", "cite": [1, 3]}], "abstain": false, "ask_who": ""}, "tokens_in": 498, "tokens_out": 65}

@@ -1,0 +1,1 @@
+{"task": "rag_answer:v1", "model": "gemini-3.5-flash-lite", "text": "{\"sentences\":[{\"text\":\"根据CEA合同模板，租客须在到期前不少于2个月书面提出续租，否则选项失效。\",\"cite\":[1,2]}],\"abstain\":false}", "parsed": {"sentences": [{"text": "根据CEA合同模板，租客须在到期前不少于2个月书面提出续租，否则选项失效。", "cite": [1, 2]}], "abstain": false, "ask_who": ""}, "tokens_in": 371, "tokens_out": 44}

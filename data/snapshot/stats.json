@@ -1,0 +1,58 @@
+{
+  "snapshot_date": "2026-11-28",
+  "srx_source": "data/raw/srx-2026-11-28/srx_det.jsonl",
+  "rows_written": 3000,
+  "by_source_before_dedupe": {
+    "srx": 22319,
+    "propertyguru": 458,
+    "edgeprop": 252,
+    "xiaohongshu": 43,
+    "carousell": 3
+  },
+  "by_source": {
+    "carousell": 3,
+    "edgeprop": 201,
+    "propertyguru": 310,
+    "srx": 2443,
+    "xiaohongshu": 43
+  },
+  "by_source_before_sampling": {
+    "srx": 17541,
+    "propertyguru": 310,
+    "xiaohongshu": 43,
+    "edgeprop": 201,
+    "carousell": 3
+  },
+  "sample": {
+    "from": 18098,
+    "kept_other_sources": 557,
+    "srx_sampled": 2443,
+    "srx_total": 17541,
+    "strata": 85,
+    "seed": 20261128,
+    "method": "all non-SRX listings + SRX stratified by planning area x whole/room"
+  },
+  "with_description": 2925,
+  "missing_coordinates": 34,
+  "duplicates_removed": 4977,
+  "geocoded": {
+    "not_found": 34,
+    "by_postal": 86,
+    "by_building_name": 17
+  },
+  "skipped": {
+    "pg_no_coords": 328
+  },
+  "agent_names_collected": 9151,
+  "redactions": {
+    "AGENT": 15876,
+    "PHONE": 4130,
+    "CEA_NO": 1260,
+    "WECHAT": 586,
+    "CARD": 5
+  },
+  "redactions_after_build": {
+    "EMAIL": 3,
+    "note": "e-mail addresses written with a space before '@', caught by a rule added after the build"
+  }
+}

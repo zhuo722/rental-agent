@@ -1,0 +1,2323 @@
+{
+ "meta": {
+  "source": "data.gov.sg",
+  "dataset_id": "d_0542d48f0991541706b58059381a6eca",
+  "dataset_name": "Parks",
+  "publisher": "NParks",
+  "downloaded_on": "2026-11-28",
+  "licence": "Singapore Open Data Licence",
+  "url": "https://data.gov.sg/datasets/d_0542d48f0991541706b58059381a6eca/view"
+ },
+ "items": [
+  {
+   "name": "Admiralty Pk",
+   "lat": 1.45033,
+   "lng": 103.78005
+  },
+  {
+   "name": "Aida Pk",
+   "lat": 1.31938,
+   "lng": 103.92793
+  },
+  {
+   "name": "Aljunied Pk",
+   "lat": 1.32914,
+   "lng": 103.87996
+  },
+  {
+   "name": "Almond Crescent PG",
+   "lat": 1.37321,
+   "lng": 103.77198
+  },
+  {
+   "name": "Ang Mo Kio Linear Park (Plot 4)",
+   "lat": 1.37903,
+   "lng": 103.86581
+  },
+  {
+   "name": "Ang Mo Kio Linear Pk (Plot 2)",
+   "lat": 1.37933,
+   "lng": 103.87176
+  },
+  {
+   "name": "Ang Mo Kio Linear Pk (Plot 3)",
+   "lat": 1.37919,
+   "lng": 103.86872
+  },
+  {
+   "name": "Ang Mo Kio Town Garden East",
+   "lat": 1.37057,
+   "lng": 103.85029
+  },
+  {
+   "name": "Ang Mo Kio Town Garden West",
+   "lat": 1.37451,
+   "lng": 103.84274
+  },
+  {
+   "name": "Ann Siang Hill Pk",
+   "lat": 1.28106,
+   "lng": 103.84612
+  },
+  {
+   "name": "Armenian Street (FCP)",
+   "lat": 1.29448,
+   "lng": 103.8495
+  },
+  {
+   "name": "Aroozoo Ave PG",
+   "lat": 1.3552,
+   "lng": 103.88596
+  },
+  {
+   "name": "Arthur Pk",
+   "lat": 1.30389,
+   "lng": 103.88821
+  },
+  {
+   "name": "Bangsawan Pk",
+   "lat": 1.32121,
+   "lng": 103.92384
+  },
+  {
+   "name": "Banyan Villas PG",
+   "lat": 1.38728,
+   "lng": 103.83885
+  },
+  {
+   "name": "Bedok Reservoir Pk",
+   "lat": 1.34599,
+   "lng": 103.92681
+  },
+  {
+   "name": "Bedok Ria Crescent PG",
+   "lat": 1.32733,
+   "lng": 103.95308
+  },
+  {
+   "name": "Bedok Terrace PG",
+   "lat": 1.32554,
+   "lng": 103.94751
+  },
+  {
+   "name": "Bedok Town Pk",
+   "lat": 1.33495,
+   "lng": 103.92387
+  },
+  {
+   "name": "Begonia Rd PG",
+   "lat": 1.38782,
+   "lng": 103.86329
+  },
+  {
+   "name": "Beng Wan Rd PG",
+   "lat": 1.32381,
+   "lng": 103.86584
+  },
+  {
+   "name": "Berlayer Creek",
+   "lat": 1.26772,
+   "lng": 103.80515
+  },
+  {
+   "name": "Beting Bronok",
+   "lat": 1.43705,
+   "lng": 104.04686
+  },
+  {
+   "name": "Bidadari Park Hillock",
+   "lat": 1.34189,
+   "lng": 103.87311
+  },
+  {
+   "name": "Bidadari Park Memorial Garden",
+   "lat": 1.33803,
+   "lng": 103.87621
+  },
+  {
+   "name": "Bidadari Park South",
+   "lat": 1.33864,
+   "lng": 103.87419
+  },
+  {
+   "name": "Bidadari Pk",
+   "lat": 1.34033,
+   "lng": 103.87442
+  },
+  {
+   "name": "Binchang Rise PG",
+   "lat": 1.34867,
+   "lng": 103.84355
+  },
+  {
+   "name": "Bishan-Ang Mo Kio Park (Pond Gardens)",
+   "lat": 1.36521,
+   "lng": 103.83641
+  },
+  {
+   "name": "Bishan-Ang Mo Kio Park (River Plains)",
+   "lat": 1.36052,
+   "lng": 103.84887
+  },
+  {
+   "name": "Bougainvillea Pk",
+   "lat": 1.32673,
+   "lng": 103.80762
+  },
+  {
+   "name": "Boundary Road Park",
+   "lat": 1.35404,
+   "lng": 103.87478
+  },
+  {
+   "name": "Brook's Park",
+   "lat": 1.40561,
+   "lng": 103.82298
+  },
+  {
+   "name": "Bukit Batok Nature Park",
+   "lat": 1.35001,
+   "lng": 103.76462
+  },
+  {
+   "name": "Bukit Batok Town Park",
+   "lat": 1.35735,
+   "lng": 103.75607
+  },
+  {
+   "name": "Bukit Canberra",
+   "lat": 1.44766,
+   "lng": 103.82487
+  },
+  {
+   "name": "Bukit Canberra (SportSG)",
+   "lat": 1.44778,
+   "lng": 103.8234
+  },
+  {
+   "name": "Bukit Chermin Boardwalk",
+   "lat": 1.26529,
+   "lng": 103.80742
+  },
+  {
+   "name": "Bukit Gombak Park",
+   "lat": 1.36722,
+   "lng": 103.75243
+  },
+  {
+   "name": "Bukit Timah Nature Reserve",
+   "lat": 1.35406,
+   "lng": 103.7791
+  },
+  {
+   "name": "Bulim Park (Phase 1)",
+   "lat": 1.35456,
+   "lng": 103.70567
+  },
+  {
+   "name": "Bunga Rampai Pk",
+   "lat": 1.34048,
+   "lng": 103.8843
+  },
+  {
+   "name": "Burgundy Crescent Playground",
+   "lat": 1.33983,
+   "lng": 103.76091
+  },
+  {
+   "name": "Butterfly Ave PG",
+   "lat": 1.33443,
+   "lng": 103.87734
+  },
+  {
+   "name": "Cactus Rd PG",
+   "lat": 1.39011,
+   "lng": 103.85224
+  },
+  {
+   "name": "Cambridge Park",
+   "lat": 1.31366,
+   "lng": 103.84684
+  },
+  {
+   "name": "Camp Road Interim Park",
+   "lat": 1.30246,
+   "lng": 103.81847
+  },
+  {
+   "name": "Canning Rise (FCP)",
+   "lat": 1.29642,
+   "lng": 103.84788
+  },
+  {
+   "name": "Carmichael Rd PG",
+   "lat": 1.34268,
+   "lng": 103.86301
+  },
+  {
+   "name": "Carpmael Park",
+   "lat": 1.3115,
+   "lng": 103.89895
+  },
+  {
+   "name": "Cashew Crescent FC PG",
+   "lat": 1.37224,
+   "lng": 103.76949
+  },
+  {
+   "name": "Cashew Link PG",
+   "lat": 1.37136,
+   "lng": 103.76893
+  },
+  {
+   "name": "Cashew Rd Interim Pk",
+   "lat": 1.3724,
+   "lng": 103.76797
+  },
+  {
+   "name": "Cashew Rd PG",
+   "lat": 1.3706,
+   "lng": 103.76467
+  },
+  {
+   "name": "Central Catchment Nature Reserve",
+   "lat": 1.38077,
+   "lng": 103.80562
+  },
+  {
+   "name": "Ceylon Road Interim Park",
+   "lat": 1.30978,
+   "lng": 103.8996
+  },
+  {
+   "name": "Changi Beach Pk",
+   "lat": 1.38316,
+   "lng": 104.00175
+  },
+  {
+   "name": "Changi East Boardwalk (Changi Ferry Ter)",
+   "lat": 1.39222,
+   "lng": 103.98418
+  },
+  {
+   "name": "Changi Heights PG",
+   "lat": 1.36284,
+   "lng": 103.9722
+  },
+  {
+   "name": "Changi Point Promenade",
+   "lat": 1.39021,
+   "lng": 103.98912
+  },
+  {
+   "name": "Changi Point Waterfront Pk",
+   "lat": 1.39043,
+   "lng": 103.98827
+  },
+  {
+   "name": "Changi Pt Ferry Terminal",
+   "lat": 1.39121,
+   "lng": 103.98731
+  },
+  {
+   "name": "Changi West Boardwalk (Changi BC)",
+   "lat": 1.39021,
+   "lng": 103.97593
+  },
+  {
+   "name": "Chartwell Dr Pk",
+   "lat": 1.35964,
+   "lng": 103.86386
+  },
+  {
+   "name": "Chempaka Ave PG",
+   "lat": 1.33187,
+   "lng": 103.87562
+  },
+  {
+   "name": "Cheng Soon Garden PG",
+   "lat": 1.33589,
+   "lng": 103.77168
+  },
+  {
+   "name": "Chestnut Close Park",
+   "lat": 1.36895,
+   "lng": 103.7733
+  },
+  {
+   "name": "Chestnut Dr PG",
+   "lat": 1.36763,
+   "lng": 103.76883
+  },
+  {
+   "name": "Chestnut Nature Park",
+   "lat": 1.37687,
+   "lng": 103.77944
+  },
+  {
+   "name": "Chiltern Drive Interim Park",
+   "lat": 1.34856,
+   "lng": 103.86201
+  },
+  {
+   "name": "Chinese Gardens",
+   "lat": 1.33859,
+   "lng": 103.72983
+  },
+  {
+   "name": "Choa Chu Kang Pk",
+   "lat": 1.38688,
+   "lng": 103.74719
+  },
+  {
+   "name": "Choa Chu Kang Way Park (PD Worksite)",
+   "lat": 1.40478,
+   "lng": 103.74583
+  },
+  {
+   "name": "Chu Yen Playground",
+   "lat": 1.3587,
+   "lng": 103.75898
+  },
+  {
+   "name": "Chuan Green PG",
+   "lat": 1.36048,
+   "lng": 103.86599
+  },
+  {
+   "name": "Chuan Lane Park",
+   "lat": 1.3522,
+   "lng": 103.85798
+  },
+  {
+   "name": "Chuan Walk PG",
+   "lat": 1.35722,
+   "lng": 103.86755
+  },
+  {
+   "name": "Chwee Chian Playground",
+   "lat": 1.27957,
+   "lng": 103.78895
+  },
+  {
+   "name": "City Green",
+   "lat": 1.31185,
+   "lng": 103.85602
+  },
+  {
+   "name": "Clementi Crescent PG",
+   "lat": 1.32352,
+   "lng": 103.7733
+  },
+  {
+   "name": "Clementi Woods Park",
+   "lat": 1.29893,
+   "lng": 103.76762
+  },
+  {
+   "name": "Clover Crescent PG",
+   "lat": 1.35105,
+   "lng": 103.84458
+  },
+  {
+   "name": "Clover Way PG",
+   "lat": 1.35018,
+   "lng": 103.84602
+  },
+  {
+   "name": "Colchester Grove Interim OS",
+   "lat": 1.35648,
+   "lng": 103.86674
+  },
+  {
+   "name": "Colchester Grove OS",
+   "lat": 1.35758,
+   "lng": 103.86745
+  },
+  {
+   "name": "Coney Island Park",
+   "lat": 1.40946,
+   "lng": 103.92151
+  },
+  {
+   "name": "Connaught Drive",
+   "lat": 1.28986,
+   "lng": 103.85328
+  },
+  {
+   "name": "Coronation Park",
+   "lat": 1.32203,
+   "lng": 103.7964
+  },
+  {
+   "name": "Countryside PG",
+   "lat": 1.39019,
+   "lng": 103.83841
+  },
+  {
+   "name": "Dairy Farm Nature Park",
+   "lat": 1.36264,
+   "lng": 103.77356
+  },
+  {
+   "name": "Dedap Place PG",
+   "lat": 1.3878,
+   "lng": 103.86841
+  },
+  {
+   "name": "Dew Garden",
+   "lat": 1.39927,
+   "lng": 103.87107
+  },
+  {
+   "name": "Dhoby Ghaut Green",
+   "lat": 1.29843,
+   "lng": 103.84585
+  },
+  {
+   "name": "Duchess Pk",
+   "lat": 1.32429,
+   "lng": 103.80548
+  },
+  {
+   "name": "Duxton Plain Pk",
+   "lat": 1.28112,
+   "lng": 103.84142
+  },
+  {
+   "name": "East Coast Park Area A",
+   "lat": 1.29405,
+   "lng": 103.86959
+  },
+  {
+   "name": "East Coast Park Area A3",
+   "lat": 1.29361,
+   "lng": 103.87743
+  },
+  {
+   "name": "East Coast Park Area B",
+   "lat": 1.29647,
+   "lng": 103.90013
+  },
+  {
+   "name": "East Coast Park Area C",
+   "lat": 1.30035,
+   "lng": 103.91246
+  },
+  {
+   "name": "East Coast Park Area D",
+   "lat": 1.30427,
+   "lng": 103.92522
+  },
+  {
+   "name": "East Coast Park Area E",
+   "lat": 1.30704,
+   "lng": 103.93263
+  },
+  {
+   "name": "East Coast Park Area E1 Car Park",
+   "lat": 1.30732,
+   "lng": 103.93022
+  },
+  {
+   "name": "East Coast Park Area F",
+   "lat": 1.30947,
+   "lng": 103.9396
+  },
+  {
+   "name": "East Coast Park Area G",
+   "lat": 1.31377,
+   "lng": 103.95892
+  },
+  {
+   "name": "East Coast Park Area H",
+   "lat": 1.31563,
+   "lng": 103.96732
+  },
+  {
+   "name": "East Coast Terrace Pk",
+   "lat": 1.31096,
+   "lng": 103.92381
+  },
+  {
+   "name": "Eastwood Pk PG",
+   "lat": 1.32316,
+   "lng": 103.95755
+  },
+  {
+   "name": "Elias Terrace PG",
+   "lat": 1.37223,
+   "lng": 103.94108
+  },
+  {
+   "name": "Elite Terrace Pk",
+   "lat": 1.3156,
+   "lng": 103.92431
+  },
+  {
+   "name": "Ellington Square Playground",
+   "lat": 1.372,
+   "lng": 103.83453
+  },
+  {
+   "name": "Empress Place",
+   "lat": 1.28696,
+   "lng": 103.85214
+  },
+  {
+   "name": "Eng Kong Garden PG",
+   "lat": 1.33692,
+   "lng": 103.76916
+  },
+  {
+   "name": "Eng Kong Place FC",
+   "lat": 1.33474,
+   "lng": 103.76725
+  },
+  {
+   "name": "Esplanade Pk",
+   "lat": 1.28942,
+   "lng": 103.8536
+  },
+  {
+   "name": "Faber Heights Open Space",
+   "lat": 1.32255,
+   "lng": 103.75761
+  },
+  {
+   "name": "Faber Heights Park",
+   "lat": 1.32384,
+   "lng": 103.75526
+  },
+  {
+   "name": "Faber Hills Playground",
+   "lat": 1.31977,
+   "lng": 103.75798
+  },
+  {
+   "name": "Farquhar Garden (FCP)",
+   "lat": 1.29569,
+   "lng": 103.84867
+  },
+  {
+   "name": "Fernvale Park",
+   "lat": 1.39751,
+   "lng": 103.87488
+  },
+  {
+   "name": "Florissa Pk PG",
+   "lat": 1.38697,
+   "lng": 103.83507
+  },
+  {
+   "name": "Fort Canning Park",
+   "lat": 1.29589,
+   "lng": 103.84661
+  },
+  {
+   "name": "Fudu Walk PG",
+   "lat": 1.38984,
+   "lng": 103.83723
+  },
+  {
+   "name": "Fulton Ave PG",
+   "lat": 1.36211,
+   "lng": 103.83352
+  },
+  {
+   "name": "Fuyong Interim Pk",
+   "lat": 1.35745,
+   "lng": 103.76875
+  },
+  {
+   "name": "Ganges Ave OS",
+   "lat": 1.29079,
+   "lng": 103.8318
+  },
+  {
+   "name": "Garden View PG",
+   "lat": 1.36043,
+   "lng": 103.86567
+  },
+  {
+   "name": "Gelenggang Park",
+   "lat": 1.37348,
+   "lng": 103.82983
+  },
+  {
+   "name": "Gentle Dr PG",
+   "lat": 1.32037,
+   "lng": 103.8407
+  },
+  {
+   "name": "Geylang East Pk",
+   "lat": 1.32177,
+   "lng": 103.88766
+  },
+  {
+   "name": "Golden Rise PG",
+   "lat": 1.33632,
+   "lng": 103.76487
+  },
+  {
+   "name": "Goldhill Ave PG",
+   "lat": 1.32113,
+   "lng": 103.83317
+  },
+  {
+   "name": "Goodlink Pk PG",
+   "lat": 1.4273,
+   "lng": 103.82539
+  },
+  {
+   "name": "Green Lane Park",
+   "lat": 1.3108,
+   "lng": 103.89248
+  },
+  {
+   "name": "Greenfield Dr PG",
+   "lat": 1.31304,
+   "lng": 103.91766
+  },
+  {
+   "name": "Greenleaf View Pk PG",
+   "lat": 1.32231,
+   "lng": 103.78809
+  },
+  {
+   "name": "Greenridge Crescent PG",
+   "lat": 1.33428,
+   "lng": 103.76576
+  },
+  {
+   "name": "Greenway South",
+   "lat": 1.34341,
+   "lng": 103.87797
+  },
+  {
+   "name": "Greenwood Crescent PG",
+   "lat": 1.33551,
+   "lng": 103.80549
+  },
+  {
+   "name": "Grove Lane PG",
+   "lat": 1.31376,
+   "lng": 103.78421
+  },
+  {
+   "name": "Guillemard Rd OS",
+   "lat": 1.31455,
+   "lng": 103.8924
+  },
+  {
+   "name": "Haig Walk (Geylang Rd-Dunman Rd)",
+   "lat": 1.30652,
+   "lng": 103.90074
+  },
+  {
+   "name": "Haig Walk Extension",
+   "lat": 1.31068,
+   "lng": 103.89868
+  },
+  {
+   "name": "Hampstead Wetlands Park",
+   "lat": 1.40919,
+   "lng": 103.86928
+  },
+  {
+   "name": "Handy Rd OS",
+   "lat": 1.29906,
+   "lng": 103.84781
+  },
+  {
+   "name": "Harvey Crescent PG",
+   "lat": 1.34066,
+   "lng": 103.95519
+  },
+  {
+   "name": "Haus Linear Park",
+   "lat": 1.36447,
+   "lng": 103.86001
+  },
+  {
+   "name": "Hazel Pk OS",
+   "lat": 1.37163,
+   "lng": 103.76364
+  },
+  {
+   "name": "HDB - Compassvale Ln (Blk 205B)",
+   "lat": 1.3851,
+   "lng": 103.89693
+  },
+  {
+   "name": "Henry Pk",
+   "lat": 1.31626,
+   "lng": 103.78312
+  },
+  {
+   "name": "Highgate Walk Playground",
+   "lat": 1.34042,
+   "lng": 103.76592
+  },
+  {
+   "name": "Hillview Crescent Playground",
+   "lat": 1.35526,
+   "lng": 103.76116
+  },
+  {
+   "name": "Hindhede Nature Park",
+   "lat": 1.35024,
+   "lng": 103.77604
+  },
+  {
+   "name": "Holland Green Linear Park",
+   "lat": 1.32146,
+   "lng": 103.77598
+  },
+  {
+   "name": "Holland Green PG",
+   "lat": 1.32681,
+   "lng": 103.78258
+  },
+  {
+   "name": "Holland Grove View FC",
+   "lat": 1.31247,
+   "lng": 103.78279
+  },
+  {
+   "name": "Holland Grove View PG",
+   "lat": 1.31293,
+   "lng": 103.78122
+  },
+  {
+   "name": "Holland Village Pk",
+   "lat": 1.31173,
+   "lng": 103.79554
+  },
+  {
+   "name": "Hong Lim Pk",
+   "lat": 1.28633,
+   "lng": 103.84705
+  },
+  {
+   "name": "Hooper Rd PG",
+   "lat": 1.3124,
+   "lng": 103.8432
+  },
+  {
+   "name": "Hoover Park (Lor Pisang Hijau Playground)",
+   "lat": 1.34388,
+   "lng": 103.77302
+  },
+  {
+   "name": "HortPark",
+   "lat": 1.27908,
+   "lng": 103.79805
+  },
+  {
+   "name": "How Sun Linear Park",
+   "lat": 1.34589,
+   "lng": 103.87814
+  },
+  {
+   "name": "Hua Guan Crescent PG",
+   "lat": 1.33701,
+   "lng": 103.78506
+  },
+  {
+   "name": "Interim Pk at Terang Bulan Ave",
+   "lat": 1.32163,
+   "lng": 103.92158
+  },
+  {
+   "name": "Irau Drive Playground",
+   "lat": 1.46194,
+   "lng": 103.84007
+  },
+  {
+   "name": "Island Gdns Walk PG",
+   "lat": 1.362,
+   "lng": 103.82844
+  },
+  {
+   "name": "Istana Pk",
+   "lat": 1.29926,
+   "lng": 103.84399
+  },
+  {
+   "name": "Jalan Dermawan Playground",
+   "lat": 1.36064,
+   "lng": 103.75861
+  },
+  {
+   "name": "Jalan Ishak Park",
+   "lat": 1.32414,
+   "lng": 103.9072
+  },
+  {
+   "name": "Jalan Mas Kuning Playground",
+   "lat": 1.30785,
+   "lng": 103.76353
+  },
+  {
+   "name": "Jalan Mas Puteh Playground",
+   "lat": 1.30899,
+   "lng": 103.76201
+  },
+  {
+   "name": "Jalan Remaja Interim Park",
+   "lat": 1.35758,
+   "lng": 103.76078
+  },
+  {
+   "name": "Jalan Sembilang Park",
+   "lat": 1.35657,
+   "lng": 103.83404
+  },
+  {
+   "name": "Jalan Senang Linear Park",
+   "lat": 1.32557,
+   "lng": 103.91718
+  },
+  {
+   "name": "Jalan Singa Park",
+   "lat": 1.33097,
+   "lng": 103.90694
+  },
+  {
+   "name": "Jalan Tekukor Playground",
+   "lat": 1.34614,
+   "lng": 103.76678
+  },
+  {
+   "name": "Jambol Place Park",
+   "lat": 1.27903,
+   "lng": 103.79019
+  },
+  {
+   "name": "Janggus Garden",
+   "lat": 1.45754,
+   "lng": 103.83698
+  },
+  {
+   "name": "Japanese Gardens",
+   "lat": 1.33501,
+   "lng": 103.73102
+  },
+  {
+   "name": "JLG: Lakeside Garden",
+   "lat": 1.33366,
+   "lng": 103.72695
+  },
+  {
+   "name": "Jln Angin Laut PG",
+   "lat": 1.33718,
+   "lng": 103.95622
+  },
+  {
+   "name": "Jln Awang Interim Pk",
+   "lat": 1.32388,
+   "lng": 103.90587
+  },
+  {
+   "name": "Jln Buloh Perindu PG",
+   "lat": 1.30848,
+   "lng": 103.91938
+  },
+  {
+   "name": "Jln Chempaka Kuning PG",
+   "lat": 1.32976,
+   "lng": 103.95016
+  },
+  {
+   "name": "Jln Daud Interim Pk",
+   "lat": 1.32559,
+   "lng": 103.90653
+  },
+  {
+   "name": "Jln Daud Pk",
+   "lat": 1.32583,
+   "lng": 103.9071
+  },
+  {
+   "name": "Jln Eunos Interim Pk",
+   "lat": 1.32493,
+   "lng": 103.906
+  },
+  {
+   "name": "Jln Geneng Interim Pk",
+   "lat": 1.35334,
+   "lng": 103.88087
+  },
+  {
+   "name": "Jln Ismail Pk",
+   "lat": 1.3232,
+   "lng": 103.90586
+  },
+  {
+   "name": "Jln Kayu Interim Pk",
+   "lat": 1.39879,
+   "lng": 103.87254
+  },
+  {
+   "name": "Jln Kayu Pk",
+   "lat": 1.3981,
+   "lng": 103.87288
+  },
+  {
+   "name": "Jln Kebaya PG",
+   "lat": 1.31411,
+   "lng": 103.78025
+  },
+  {
+   "name": "Jln Kelichap PG",
+   "lat": 1.34678,
+   "lng": 103.88182
+  },
+  {
+   "name": "Jln Limau Kasturi OS",
+   "lat": 1.32449,
+   "lng": 103.94623
+  },
+  {
+   "name": "Jln Limau Kasturi PG",
+   "lat": 1.32397,
+   "lng": 103.94639
+  },
+  {
+   "name": "Jln Limau Manis PG",
+   "lat": 1.32473,
+   "lng": 103.94904
+  },
+  {
+   "name": "Jln Naung PG",
+   "lat": 1.36956,
+   "lng": 103.89282
+  },
+  {
+   "name": "Jln Pari Burong PG",
+   "lat": 1.33383,
+   "lng": 103.94696
+  },
+  {
+   "name": "Jln Pari Dedap PG",
+   "lat": 1.33302,
+   "lng": 103.94388
+  },
+  {
+   "name": "Jln Pelatok OS",
+   "lat": 1.34617,
+   "lng": 103.96086
+  },
+  {
+   "name": "Jln Pelatok PG",
+   "lat": 1.34614,
+   "lng": 103.96034
+  },
+  {
+   "name": "Jln Pintau PG",
+   "lat": 1.35395,
+   "lng": 103.83997
+  },
+  {
+   "name": "Jln Rasok Pk",
+   "lat": 1.4165,
+   "lng": 103.75903
+  },
+  {
+   "name": "Jln Riang PG",
+   "lat": 1.34714,
+   "lng": 103.8674
+  },
+  {
+   "name": "Jln Selaseh PG",
+   "lat": 1.3856,
+   "lng": 103.87338
+  },
+  {
+   "name": "Jln Senang PG",
+   "lat": 1.32902,
+   "lng": 103.91557
+  },
+  {
+   "name": "Jln Sendudok Park",
+   "lat": 1.4439,
+   "lng": 103.82716
+  },
+  {
+   "name": "Jln Yasin Interim Pk",
+   "lat": 1.32136,
+   "lng": 103.90555
+  },
+  {
+   "name": "Joo Chiat Terrace Pk",
+   "lat": 1.31441,
+   "lng": 103.9017
+  },
+  {
+   "name": "Jubilee Park (FCP)",
+   "lat": 1.29337,
+   "lng": 103.84485
+  },
+  {
+   "name": "Jupiter Playground",
+   "lat": 1.35827,
+   "lng": 103.82514
+  },
+  {
+   "name": "Jurong Central Park",
+   "lat": 1.33798,
+   "lng": 103.70787
+  },
+  {
+   "name": "Kallang Linear Park",
+   "lat": 1.35045,
+   "lng": 103.8557
+  },
+  {
+   "name": "Kallang Riverside Pk",
+   "lat": 1.30772,
+   "lng": 103.86882
+  },
+  {
+   "name": "Kampong Glam Pk",
+   "lat": 1.30245,
+   "lng": 103.863
+  },
+  {
+   "name": "Kandis Garden",
+   "lat": 1.45619,
+   "lng": 103.83564
+  },
+  {
+   "name": "Katong Pk",
+   "lat": 1.29717,
+   "lng": 103.88635
+  },
+  {
+   "name": "Kemuning Pk",
+   "lat": 1.43933,
+   "lng": 103.82708
+  },
+  {
+   "name": "Kent Ridge Park",
+   "lat": 1.28439,
+   "lng": 103.79032
+  },
+  {
+   "name": "Kew Ave PG",
+   "lat": 1.32163,
+   "lng": 103.94845
+  },
+  {
+   "name": "Kew Crescent PG",
+   "lat": 1.31919,
+   "lng": 103.94859
+  },
+  {
+   "name": "Kew Dr PG",
+   "lat": 1.32071,
+   "lng": 103.95175
+  },
+  {
+   "name": "Kheam Hock Park",
+   "lat": 1.33042,
+   "lng": 103.81923
+  },
+  {
+   "name": "Kim Pong Park",
+   "lat": 1.28359,
+   "lng": 103.82974
+  },
+  {
+   "name": "Kim Seng Pk",
+   "lat": 1.29262,
+   "lng": 103.83426
+  },
+  {
+   "name": "King's Dock Park",
+   "lat": 1.26396,
+   "lng": 103.81741
+  },
+  {
+   "name": "King's Dr PG",
+   "lat": 1.31909,
+   "lng": 103.80606
+  },
+  {
+   "name": "King's Rd Park",
+   "lat": 1.31689,
+   "lng": 103.8049
+  },
+  {
+   "name": "Koon Seng Park",
+   "lat": 1.31104,
+   "lng": 103.90283
+  },
+  {
+   "name": "Kranji Coastal Nature Park",
+   "lat": 1.44349,
+   "lng": 103.73491
+  },
+  {
+   "name": "Kranji Marshes",
+   "lat": 1.41916,
+   "lng": 103.73023
+  },
+  {
+   "name": "Kranji Reservoir Park A",
+   "lat": 1.43821,
+   "lng": 103.74294
+  },
+  {
+   "name": "Kranji Reservoir Park B",
+   "lat": 1.43965,
+   "lng": 103.73783
+  },
+  {
+   "name": "Labrador Nature Park",
+   "lat": 1.26437,
+   "lng": 103.8034
+  },
+  {
+   "name": "Labrador Nature Reserve",
+   "lat": 1.26736,
+   "lng": 103.80204
+  },
+  {
+   "name": "Labrador Villa Park",
+   "lat": 1.27053,
+   "lng": 103.80091
+  },
+  {
+   "name": "Lakeside Grove Fitness Corner",
+   "lat": 1.33972,
+   "lng": 103.71706
+  },
+  {
+   "name": "Lakeside Grove Playground",
+   "lat": 1.34007,
+   "lng": 103.71859
+  },
+  {
+   "name": "Leban Park",
+   "lat": 1.37246,
+   "lng": 103.82929
+  },
+  {
+   "name": "Legundi Pk",
+   "lat": 1.44116,
+   "lng": 103.82207
+  },
+  {
+   "name": "Lengkong Enam Park",
+   "lat": 1.32736,
+   "lng": 103.91474
+  },
+  {
+   "name": "Lentor Green PG",
+   "lat": 1.38529,
+   "lng": 103.83706
+  },
+  {
+   "name": "Lentor Grove PG",
+   "lat": 1.38638,
+   "lng": 103.83837
+  },
+  {
+   "name": "Lentor Rd PG",
+   "lat": 1.38829,
+   "lng": 103.83757
+  },
+  {
+   "name": "Lentor Street PG",
+   "lat": 1.3901,
+   "lng": 103.83428
+  },
+  {
+   "name": "Lentor Vale PG",
+   "lat": 1.38805,
+   "lng": 103.83615
+  },
+  {
+   "name": "Lentor Walk PG",
+   "lat": 1.38863,
+   "lng": 103.83838
+  },
+  {
+   "name": "Lilac Dr PG",
+   "lat": 1.38115,
+   "lng": 103.86114
+  },
+  {
+   "name": "Limau Garden PG",
+   "lat": 1.32248,
+   "lng": 103.95069
+  },
+  {
+   "name": "Limau Villas PG",
+   "lat": 1.32387,
+   "lng": 103.95051
+  },
+  {
+   "name": "Lorong 40 Geylang PG",
+   "lat": 1.31363,
+   "lng": 103.88937
+  },
+  {
+   "name": "Lorong Kemunchup Playground",
+   "lat": 1.36039,
+   "lng": 103.76093
+  },
+  {
+   "name": "Lorong Marican Park",
+   "lat": 1.32389,
+   "lng": 103.90793
+  },
+  {
+   "name": "Lorong Marzuki Park",
+   "lat": 1.3238,
+   "lng": 103.90834
+  },
+  {
+   "name": "Lorong Melayu Park",
+   "lat": 1.324,
+   "lng": 103.90933
+  },
+  {
+   "name": "Lorong Ong Lye Park",
+   "lat": 1.34776,
+   "lng": 103.8787
+  },
+  {
+   "name": "Lorong Sarina Interim Pk",
+   "lat": 1.32014,
+   "lng": 103.90608
+  },
+  {
+   "name": "Lorong Tanggam Pk",
+   "lat": 1.39898,
+   "lng": 103.87375
+  },
+  {
+   "name": "Lower Peirce Reservoir Park",
+   "lat": 1.36921,
+   "lng": 103.8265
+  },
+  {
+   "name": "Lower Seletar Reservoir Park",
+   "lat": 1.40744,
+   "lng": 103.82889
+  },
+  {
+   "name": "Loyang View PG",
+   "lat": 1.36304,
+   "lng": 103.96564
+  },
+  {
+   "name": "Lucky Gardens PG",
+   "lat": 1.31929,
+   "lng": 103.94138
+  },
+  {
+   "name": "Luxus Hills Park",
+   "lat": 1.37948,
+   "lng": 103.87473
+  },
+  {
+   "name": "MacPherson Linear Pk",
+   "lat": 1.3338,
+   "lng": 103.88171
+  },
+  {
+   "name": "MacRitchie Reservoir Pk",
+   "lat": 1.34345,
+   "lng": 103.83628
+  },
+  {
+   "name": "Malcolm Pk",
+   "lat": 1.32256,
+   "lng": 103.82652
+  },
+  {
+   "name": "Maple Lane Park",
+   "lat": 1.32999,
+   "lng": 103.79259
+  },
+  {
+   "name": "Mar Thoma Road Park",
+   "lat": 1.32736,
+   "lng": 103.86203
+  },
+  {
+   "name": "Mariam Walk PG",
+   "lat": 1.35955,
+   "lng": 103.96855
+  },
+  {
+   "name": "Mariam Way PG",
+   "lat": 1.36195,
+   "lng": 103.96623
+  },
+  {
+   "name": "Marine Parade Rd Pk",
+   "lat": 1.3049,
+   "lng": 103.90803
+  },
+  {
+   "name": "Market Street Park",
+   "lat": 1.28345,
+   "lng": 103.85025
+  },
+  {
+   "name": "Marsiling Park",
+   "lat": 1.43763,
+   "lng": 103.76993
+  },
+  {
+   "name": "Mayfair Pk",
+   "lat": 1.34153,
+   "lng": 103.78086
+  },
+  {
+   "name": "Mayflower Crescent PG",
+   "lat": 1.37273,
+   "lng": 103.83953
+  },
+  {
+   "name": "Mei Hwan Crescent PG",
+   "lat": 1.35277,
+   "lng": 103.86174
+  },
+  {
+   "name": "Mei Hwan Dr PG",
+   "lat": 1.35335,
+   "lng": 103.86347
+  },
+  {
+   "name": "Meng Suan Interim Park",
+   "lat": 1.40299,
+   "lng": 103.81539
+  },
+  {
+   "name": "Mera Terrace PG",
+   "lat": 1.3474,
+   "lng": 103.96351
+  },
+  {
+   "name": "Meragi Rd PG",
+   "lat": 1.34438,
+   "lng": 103.96028
+  },
+  {
+   "name": "Meyer Rd PG",
+   "lat": 1.29857,
+   "lng": 103.8942
+  },
+  {
+   "name": "Mimosa Rd PG",
+   "lat": 1.38419,
+   "lng": 103.86304
+  },
+  {
+   "name": "Mimosa Terrace PG",
+   "lat": 1.38405,
+   "lng": 103.86045
+  },
+  {
+   "name": "Mimosa Walk PG",
+   "lat": 1.3831,
+   "lng": 103.86146
+  },
+  {
+   "name": "Mount Emily Pk",
+   "lat": 1.30439,
+   "lng": 103.8476
+  },
+  {
+   "name": "Mount Faber Park",
+   "lat": 1.27055,
+   "lng": 103.81933
+  },
+  {
+   "name": "Mount Sinai Plain PG",
+   "lat": 1.31572,
+   "lng": 103.7811
+  },
+  {
+   "name": "Mt Batten Rd/Old Airport Rd OS",
+   "lat": 1.30574,
+   "lng": 103.88331
+  },
+  {
+   "name": "Mugliston Pk PG",
+   "lat": 1.38545,
+   "lng": 103.87791
+  },
+  {
+   "name": "Namly Pk",
+   "lat": 1.3233,
+   "lng": 103.79658
+  },
+  {
+   "name": "Native Plant Centre",
+   "lat": 1.41728,
+   "lng": 103.72748
+  },
+  {
+   "name": "Neram Crescent PG",
+   "lat": 1.38559,
+   "lng": 103.86574
+  },
+  {
+   "name": "Nim Crescent OS",
+   "lat": 1.38308,
+   "lng": 103.86684
+  },
+  {
+   "name": "Nim Meadow Park",
+   "lat": 1.37862,
+   "lng": 103.8634
+  },
+  {
+   "name": "North Bridge Garden",
+   "lat": 1.30411,
+   "lng": 103.86215
+  },
+  {
+   "name": "Novena Pk",
+   "lat": 1.32231,
+   "lng": 103.84281
+  },
+  {
+   "name": "Novena Rise Pk",
+   "lat": 1.32463,
+   "lng": 103.84285
+  },
+  {
+   "name": "Oasis@Mulberry Pk",
+   "lat": 1.3329,
+   "lng": 103.87844
+  },
+  {
+   "name": "Old Upper Aljunied Road",
+   "lat": 1.33905,
+   "lng": 103.87499
+  },
+  {
+   "name": "Onan Road Green Space",
+   "lat": 1.3101,
+   "lng": 103.90072
+  },
+  {
+   "name": "One-North Park",
+   "lat": 1.30428,
+   "lng": 103.79037
+  },
+  {
+   "name": "Opera Estate Football Field",
+   "lat": 1.3201,
+   "lng": 103.92446
+  },
+  {
+   "name": "Orchard Fountain Corner",
+   "lat": 1.30159,
+   "lng": 103.83761
+  },
+  {
+   "name": "Orchid Village PG",
+   "lat": 1.3357,
+   "lng": 103.80171
+  },
+  {
+   "name": "Pandan Reservoir Fitness Corner",
+   "lat": 1.3175,
+   "lng": 103.74875
+  },
+  {
+   "name": "Park at Sembawang Alley",
+   "lat": 1.44873,
+   "lng": 103.81904
+  },
+  {
+   "name": "Parliament Promenade",
+   "lat": 1.28858,
+   "lng": 103.85
+  },
+  {
+   "name": "Parry Ave Interim Pk",
+   "lat": 1.36393,
+   "lng": 103.88113
+  },
+  {
+   "name": "Parry Rd PG",
+   "lat": 1.36603,
+   "lng": 103.8775
+  },
+  {
+   "name": "Pasir Panjang Nursery",
+   "lat": 1.28159,
+   "lng": 103.79387
+  },
+  {
+   "name": "Pasir Panjang Park",
+   "lat": 1.27875,
+   "lng": 103.78392
+  },
+  {
+   "name": "Pasir Ris Pk",
+   "lat": 1.37868,
+   "lng": 103.95217
+  },
+  {
+   "name": "Pasir Ris Town Pk",
+   "lat": 1.37169,
+   "lng": 103.95241
+  },
+  {
+   "name": "Pavilion Park Playground",
+   "lat": 1.37229,
+   "lng": 103.75198
+  },
+  {
+   "name": "Pavilion Playground II",
+   "lat": 1.36834,
+   "lng": 103.75343
+  },
+  {
+   "name": "Paya Lebar Crescent OS",
+   "lat": 1.34897,
+   "lng": 103.88357
+  },
+  {
+   "name": "Paya Lebar Road Park",
+   "lat": 1.33285,
+   "lng": 103.88858
+  },
+  {
+   "name": "Pearl's Hill City Pk",
+   "lat": 1.28451,
+   "lng": 103.83873
+  },
+  {
+   "name": "Pebble Garden",
+   "lat": 1.45064,
+   "lng": 103.82949
+  },
+  {
+   "name": "Pek Kio Park",
+   "lat": 1.31633,
+   "lng": 103.8494
+  },
+  {
+   "name": "Pemimpin Place PG",
+   "lat": 1.35337,
+   "lng": 103.84272
+  },
+  {
+   "name": "Penang Rd OS",
+   "lat": 1.30024,
+   "lng": 103.84149
+  },
+  {
+   "name": "Pesari Walk PG",
+   "lat": 1.32443,
+   "lng": 103.95398
+  },
+  {
+   "name": "Phoenix Park",
+   "lat": 1.37589,
+   "lng": 103.75724
+  },
+  {
+   "name": "Pk Villas Terrace PG",
+   "lat": 1.36899,
+   "lng": 103.87996
+  },
+  {
+   "name": "Platina Rd PG",
+   "lat": 1.42755,
+   "lng": 103.82612
+  },
+  {
+   "name": "Poh Huat Rd PG",
+   "lat": 1.36694,
+   "lng": 103.88161
+  },
+  {
+   "name": "Pulau Sekudu",
+   "lat": 1.40392,
+   "lng": 103.98804
+  },
+  {
+   "name": "Pulau Ubin and Chek Jawa",
+   "lat": 1.41375,
+   "lng": 103.96541
+  },
+  {
+   "name": "Pulau Unum",
+   "lat": 1.43303,
+   "lng": 104.05378
+  },
+  {
+   "name": "Punggol Heritage Trail Phase 1",
+   "lat": 1.41371,
+   "lng": 103.9097
+  },
+  {
+   "name": "Punggol Heritage Trail Phase 2 (Interim Boundary)",
+   "lat": 1.41976,
+   "lng": 103.91022
+  },
+  {
+   "name": "Punggol Pk",
+   "lat": 1.37694,
+   "lng": 103.89864
+  },
+  {
+   "name": "Punggol Waterway Pk",
+   "lat": 1.411,
+   "lng": 103.90482
+  },
+  {
+   "name": "Raffles Place Pk",
+   "lat": 1.28359,
+   "lng": 103.8515
+  },
+  {
+   "name": "Rail Corridor",
+   "lat": 1.4034,
+   "lng": 103.75356
+  },
+  {
+   "name": "Railway Corridor Rifle Range Connector",
+   "lat": 1.34138,
+   "lng": 103.77932
+  },
+  {
+   "name": "Realty Park",
+   "lat": 1.36821,
+   "lng": 103.89013
+  },
+  {
+   "name": "Richards Ave Pk",
+   "lat": 1.36093,
+   "lng": 103.88213
+  },
+  {
+   "name": "Rifle Range Nature Park",
+   "lat": 1.34716,
+   "lng": 103.78406
+  },
+  {
+   "name": "Rowell Rd OS",
+   "lat": 1.30842,
+   "lng": 103.85485
+  },
+  {
+   "name": "Saraca Rd PG",
+   "lat": 1.38667,
+   "lng": 103.85864
+  },
+  {
+   "name": "Savoy Pk PG",
+   "lat": 1.33341,
+   "lng": 103.76993
+  },
+  {
+   "name": "SBG LC ARBO/PRC/PRU",
+   "lat": 1.32184,
+   "lng": 103.8179
+  },
+  {
+   "name": "SBG LC Zone 1 (TNC)",
+   "lat": 1.31002,
+   "lng": 103.81562
+  },
+  {
+   "name": "SBG LC Zone 2 (CC/BTC)",
+   "lat": 1.321,
+   "lng": 103.81696
+  },
+  {
+   "name": "SBG LC Zone 3 (NOG/PV)",
+   "lat": 1.31291,
+   "lng": 103.81406
+  },
+  {
+   "name": "Sea Breeze Avenue Park",
+   "lat": 1.33866,
+   "lng": 103.95219
+  },
+  {
+   "name": "Sea Breeze Garden Park",
+   "lat": 1.33787,
+   "lng": 103.95042
+  },
+  {
+   "name": "Seletar Terrace PG",
+   "lat": 1.38148,
+   "lng": 103.86877
+  },
+  {
+   "name": "Sembawang Hot Spring Park",
+   "lat": 1.43433,
+   "lng": 103.82265
+  },
+  {
+   "name": "Sembawang Pk",
+   "lat": 1.4615,
+   "lng": 103.83685
+  },
+  {
+   "name": "Sengkang Riverside Pk",
+   "lat": 1.39929,
+   "lng": 103.88417
+  },
+  {
+   "name": "Sennett Ave Linear Pk",
+   "lat": 1.31758,
+   "lng": 103.93596
+  },
+  {
+   "name": "Sennett Ave OS",
+   "lat": 1.31879,
+   "lng": 103.93933
+  },
+  {
+   "name": "Sennett Ave PG",
+   "lat": 1.31697,
+   "lng": 103.93628
+  },
+  {
+   "name": "Serenade Walk PG",
+   "lat": 1.37992,
+   "lng": 103.83456
+  },
+  {
+   "name": "Sg Api Api Pk",
+   "lat": 1.37888,
+   "lng": 103.946
+  },
+  {
+   "name": "Shangri-La Playground",
+   "lat": 1.37102,
+   "lng": 103.83239
+  },
+  {
+   "name": "Shelford Rd PG",
+   "lat": 1.32837,
+   "lng": 103.81043
+  },
+  {
+   "name": "Sian Tuan Interim Park",
+   "lat": 1.33859,
+   "lng": 103.78619
+  },
+  {
+   "name": "Siang Kuang Ave Interim Pk",
+   "lat": 1.32983,
+   "lng": 103.87305
+  },
+  {
+   "name": "Siglap Linear Pk (Jln B'wan-Upp EC Rd)",
+   "lat": 1.31438,
+   "lng": 103.92741
+  },
+  {
+   "name": "Siglap Linear Pk (Upp EC Rd-M Parade)",
+   "lat": 1.31128,
+   "lng": 103.92841
+  },
+  {
+   "name": "Silat Avenue Park",
+   "lat": 1.27608,
+   "lng": 103.8298
+  },
+  {
+   "name": "Sisters' Island Marine Park",
+   "lat": 1.21437,
+   "lng": 103.83367
+  },
+  {
+   "name": "Sixth Ave PG",
+   "lat": 1.32244,
+   "lng": 103.79128
+  },
+  {
+   "name": "Somme Rd PG",
+   "lat": 1.31148,
+   "lng": 103.85815
+  },
+  {
+   "name": "Soo Chow Walk PG",
+   "lat": 1.35365,
+   "lng": 103.83203
+  },
+  {
+   "name": "Springleaf Ave PG",
+   "lat": 1.4009,
+   "lng": 103.8226
+  },
+  {
+   "name": "Springleaf Garden PG",
+   "lat": 1.39804,
+   "lng": 103.82232
+  },
+  {
+   "name": "Springleaf Nature Park",
+   "lat": 1.40189,
+   "lng": 103.8203
+  },
+  {
+   "name": "Springside Pk",
+   "lat": 1.40567,
+   "lng": 103.82061
+  },
+  {
+   "name": "St Anne's Wood PG",
+   "lat": 1.39164,
+   "lng": 103.90374
+  },
+  {
+   "name": "St Michael's FC",
+   "lat": 1.3265,
+   "lng": 103.86511
+  },
+  {
+   "name": "St Michael's PG",
+   "lat": 1.32623,
+   "lng": 103.86489
+  },
+  {
+   "name": "St. Nicholas View Playground",
+   "lat": 1.37163,
+   "lng": 103.83279
+  },
+  {
+   "name": "Stratton Walk PG",
+   "lat": 1.3792,
+   "lng": 103.86692
+  },
+  {
+   "name": "Sun Plaza Pk",
+   "lat": 1.35856,
+   "lng": 103.94344
+  },
+  {
+   "name": "Sunbird Circle PG",
+   "lat": 1.33909,
+   "lng": 103.95824
+  },
+  {
+   "name": "Sungei Buloh Southern Extension",
+   "lat": 1.43629,
+   "lng": 103.71979
+  },
+  {
+   "name": "Sungei Buloh Wetland Reserve",
+   "lat": 1.44474,
+   "lng": 103.72452
+  },
+  {
+   "name": "Sunrise Close PG",
+   "lat": 1.38701,
+   "lng": 103.85751
+  },
+  {
+   "name": "Sunrise Dr PG I",
+   "lat": 1.38831,
+   "lng": 103.85737
+  },
+  {
+   "name": "Sunrise Dr PG II",
+   "lat": 1.3903,
+   "lng": 103.85525
+  },
+  {
+   "name": "Sunrise Place PG",
+   "lat": 1.38694,
+   "lng": 103.8566
+  },
+  {
+   "name": "Sunrise Terrace OS",
+   "lat": 1.38825,
+   "lng": 103.85612
+  },
+  {
+   "name": "Sunrise Way PG",
+   "lat": 1.38767,
+   "lng": 103.85668
+  },
+  {
+   "name": "Sunset Heights OS",
+   "lat": 1.32795,
+   "lng": 103.76887
+  },
+  {
+   "name": "Sunset Way PG",
+   "lat": 1.32679,
+   "lng": 103.76641
+  },
+  {
+   "name": "Sunset Way Pk",
+   "lat": 1.32769,
+   "lng": 103.76478
+  },
+  {
+   "name": "Surin Ave Neighbourhood Pk",
+   "lat": 1.35558,
+   "lng": 103.88409
+  },
+  {
+   "name": "Tai Hwan Terrace PG",
+   "lat": 1.35645,
+   "lng": 103.86034
+  },
+  {
+   "name": "Tai Keng Gardens PG",
+   "lat": 1.34617,
+   "lng": 103.88505
+  },
+  {
+   "name": "Tai Keng Place PG",
+   "lat": 1.34504,
+   "lng": 103.88484
+  },
+  {
+   "name": "Taman Damai Interim Park",
+   "lat": 1.32885,
+   "lng": 103.72379
+  },
+  {
+   "name": "Taman Jurong Oasis Interim Park",
+   "lat": 1.33625,
+   "lng": 103.71895
+  },
+  {
+   "name": "Taman Kembangan PG",
+   "lat": 1.325,
+   "lng": 103.9144
+  },
+  {
+   "name": "Taman Mas Merah Playground",
+   "lat": 1.3087,
+   "lng": 103.76473
+  },
+  {
+   "name": "Taman Permata Pk",
+   "lat": 1.35007,
+   "lng": 103.83499
+  },
+  {
+   "name": "Tamarind Rd PG",
+   "lat": 1.3897,
+   "lng": 103.8602
+  },
+  {
+   "name": "Tampines Boulevard Park",
+   "lat": 1.36168,
+   "lng": 103.94395
+  },
+  {
+   "name": "Tampines Eco Green Pk",
+   "lat": 1.36371,
+   "lng": 103.94838
+  },
+  {
+   "name": "Tanah Merah PG",
+   "lat": 1.32903,
+   "lng": 103.94688
+  },
+  {
+   "name": "Tanah Puteh Pk",
+   "lat": 1.31583,
+   "lng": 103.93136
+  },
+  {
+   "name": "Tanjong Katong Rd South PG",
+   "lat": 1.30017,
+   "lng": 103.89732
+  },
+  {
+   "name": "Tanjong Pagar Pk",
+   "lat": 1.27656,
+   "lng": 103.84663
+  },
+  {
+   "name": "Tavistock Ave Pk",
+   "lat": 1.37021,
+   "lng": 103.86536
+  },
+  {
+   "name": "Teacher's Estate Park",
+   "lat": 1.38475,
+   "lng": 103.83299
+  },
+  {
+   "name": "Teacher's Estate PG",
+   "lat": 1.38199,
+   "lng": 103.8292
+  },
+  {
+   "name": "Telok Ayer Green",
+   "lat": 1.28147,
+   "lng": 103.84764
+  },
+  {
+   "name": "Telok Ayer Pk",
+   "lat": 1.27818,
+   "lng": 103.84669
+  },
+  {
+   "name": "Telok Blangah Hill Park",
+   "lat": 1.27866,
+   "lng": 103.81025
+  },
+  {
+   "name": "Telok Kurau Lorong N Pk",
+   "lat": 1.31033,
+   "lng": 103.91281
+  },
+  {
+   "name": "Telok Kurau Pk",
+   "lat": 1.31536,
+   "lng": 103.91429
+  },
+  {
+   "name": "Tengah Linear Woods",
+   "lat": 1.3571,
+   "lng": 103.73691
+  },
+  {
+   "name": "The Foothills Fort Canning Pk",
+   "lat": 1.29226,
+   "lng": 103.84569
+  },
+  {
+   "name": "The Inglewood PG",
+   "lat": 1.36107,
+   "lng": 103.83005
+  },
+  {
+   "name": "Thomson Green PG",
+   "lat": 1.37869,
+   "lng": 103.83262
+  },
+  {
+   "name": "Thomson Nature Park",
+   "lat": 1.38264,
+   "lng": 103.82204
+  },
+  {
+   "name": "Thomson Pk",
+   "lat": 1.35429,
+   "lng": 103.83436
+  },
+  {
+   "name": "Thomson Rd PG",
+   "lat": 1.31626,
+   "lng": 103.84371
+  },
+  {
+   "name": "Thomson Walk PG",
+   "lat": 1.376,
+   "lng": 103.83249
+  },
+  {
+   "name": "Thong Soon Green PG",
+   "lat": 1.40005,
+   "lng": 103.81839
+  },
+  {
+   "name": "Thrift Dr OS",
+   "lat": 1.34389,
+   "lng": 103.88325
+  },
+  {
+   "name": "Tiong Bahru Pk",
+   "lat": 1.28762,
+   "lng": 103.82403
+  },
+  {
+   "name": "Toa Payoh Town Pk",
+   "lat": 1.33057,
+   "lng": 103.84795
+  },
+  {
+   "name": "Toh Close Interim Park",
+   "lat": 1.36391,
+   "lng": 103.96992
+  },
+  {
+   "name": "Tras Link Pk",
+   "lat": 1.27646,
+   "lng": 103.84379
+  },
+  {
+   "name": "Turnhouse Pk",
+   "lat": 1.3899,
+   "lng": 103.97898
+  },
+  {
+   "name": "University Rd Pk",
+   "lat": 1.32545,
+   "lng": 103.81767
+  },
+  {
+   "name": "Upper Paya Lebar Interim Park",
+   "lat": 1.34358,
+   "lng": 103.88246
+  },
+  {
+   "name": "Upper Peirce Reservoir Park",
+   "lat": 1.37279,
+   "lng": 103.81187
+  },
+  {
+   "name": "Upper Seletar Reservoir Park",
+   "lat": 1.40126,
+   "lng": 103.80744
+  },
+  {
+   "name": "Upper Serangoon Park",
+   "lat": 1.35164,
+   "lng": 103.87523
+  },
+  {
+   "name": "Venus Green",
+   "lat": 1.35867,
+   "lng": 103.82727
+  },
+  {
+   "name": "Victoria Park Playground",
+   "lat": 1.3219,
+   "lng": 103.80181
+  },
+  {
+   "name": "Villa Verde Pk",
+   "lat": 1.39042,
+   "lng": 103.75295
+  },
+  {
+   "name": "Villa Verde Pk Extension",
+   "lat": 1.389,
+   "lng": 103.75413
+  },
+  {
+   "name": "War Memorial Pk",
+   "lat": 1.29282,
+   "lng": 103.85482
+  },
+  {
+   "name": "Waringin Pk PG",
+   "lat": 1.32302,
+   "lng": 103.91918
+  },
+  {
+   "name": "Waterboat House Garden",
+   "lat": 1.28732,
+   "lng": 103.85347
+  },
+  {
+   "name": "Watten Heights PG",
+   "lat": 1.33151,
+   "lng": 103.80818
+  },
+  {
+   "name": "West Coast Green Playground",
+   "lat": 1.31556,
+   "lng": 103.75636
+  },
+  {
+   "name": "West Coast Park",
+   "lat": 1.29747,
+   "lng": 103.76283
+  },
+  {
+   "name": "West Coast Place Playground",
+   "lat": 1.31425,
+   "lng": 103.75845
+  },
+  {
+   "name": "Westville Playground",
+   "lat": 1.3536,
+   "lng": 103.69954
+  },
+  {
+   "name": "Westwood Family Park",
+   "lat": 1.35295,
+   "lng": 103.6971
+  },
+  {
+   "name": "Westwood Park Playground",
+   "lat": 1.3518,
+   "lng": 103.70105
+  },
+  {
+   "name": "Wilkinson Interim Pk",
+   "lat": 1.30165,
+   "lng": 103.88731
+  },
+  {
+   "name": "Windsor Nature Park",
+   "lat": 1.35682,
+   "lng": 103.82126
+  },
+  {
+   "name": "Woodlands Healing Garden",
+   "lat": 1.42507,
+   "lng": 103.79272
+  },
+  {
+   "name": "Woodlands Town Pk East",
+   "lat": 1.43667,
+   "lng": 103.77933
+  },
+  {
+   "name": "Woodlands Waterfront Pk",
+   "lat": 1.45336,
+   "lng": 103.78132
+  },
+  {
+   "name": "Yarrow Park",
+   "lat": 1.31542,
+   "lng": 103.9215
+  },
+  {
+   "name": "Yio Chu Kang Gardens PG",
+   "lat": 1.38068,
+   "lng": 103.83749
+  },
+  {
+   "name": "Yishun Neighbourhood Pk",
+   "lat": 1.43776,
+   "lng": 103.83506
+  },
+  {
+   "name": "Yishun Pk",
+   "lat": 1.42438,
+   "lng": 103.84261
+  },
+  {
+   "name": "Yishun Pond Pk",
+   "lat": 1.42801,
+   "lng": 103.83949
+  },
+  {
+   "name": "Youth Olympic Pk",
+   "lat": 1.28903,
+   "lng": 103.86064
+  },
+  {
+   "name": "Yunnan Park",
+   "lat": 1.33748,
+   "lng": 103.6929
+  },
+  {
+   "name": "Zhenghua Nature Park",
+   "lat": 1.36783,
+   "lng": 103.77835
+  }
+ ]
+}

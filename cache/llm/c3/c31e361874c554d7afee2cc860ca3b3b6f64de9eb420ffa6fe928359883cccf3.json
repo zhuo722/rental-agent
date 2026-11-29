@@ -1,0 +1,1 @@
+{"task": "rag_grade:v1", "model": "gemini-3.5-flash-lite", "text": "{\n  \"relevant_ids\": [\n    \"cea-renting-guide#2\",\n    \"scam-rental#2\",\n    \"scam-rental#3\"\n  ],\n  \"enough\": true,\n  \"missing\": \"\"\n}", "parsed": {"relevant_ids": ["cea-renting-guide#2", "scam-rental#2", "scam-rental#3"], "enough": true, "missing": ""}, "tokens_in": 1181, "tokens_out": 59}

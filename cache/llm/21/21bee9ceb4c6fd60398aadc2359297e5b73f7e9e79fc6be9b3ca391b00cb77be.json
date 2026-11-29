@@ -1,0 +1,1 @@
+{"task": "learn_statement:v1", "model": "gemini-3.5-flash-lite", "text": "{\n  \"items\": [\n    {\n      \"dimension\": \"commute\",\n      \"effect\": \"more\",\n      \"quote\": \"commute\"\n    }\n  ]\n}", "parsed": {"items": [{"dimension": "commute", "effect": "more", "quote": "commute"}]}, "tokens_in": 167, "tokens_out": 44}

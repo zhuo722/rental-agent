@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lumen · Singapore rental agent</title>
+<meta name="theme-color" content="#f5f3ee">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+<link rel="stylesheet" href="/static/style.css?v=23">
+<script src="/static/i18n.js?v=23"></script>
+</head>
+<body class="mode-landing">
+
+<!-- Particle stage behind the landing page: WebGL points + a 2D layer for lines and rings + DOM labels -->
+<div id="stage" aria-hidden="true">
+  <canvas id="fx"></canvas>
+  <canvas id="gl"></canvas>
+  <div id="labels"></div>
+</div>
+<div id="veil" aria-hidden="true"></div>
+
+<!-- ============================================================ LANDING -->
+<header id="nav">
+  <a class="brand" href="#" data-home><span class="mark"><i></i></span><span class="word">Lumen</span><span class="tag" data-i18n="brand.tag"></span></a>
+  <nav class="chapters" id="chapters">
+    <button data-to="scan"><b>01</b><span data-i18n="ch.scan"></span></button>
+    <button data-to="funnel"><b>02</b><span data-i18n="ch.funnel"></span></button>
+    <button data-to="commute"><b>03</b><span data-i18n="ch.commute"></span></button>
+    <button data-to="evidence"><b>04</b><span data-i18n="ch.evidence"></span></button>
+    <button data-to="guard"><b>05</b><span data-i18n="ch.guard"></span></button>
+  </nav>
+  <div class="nav-right">
+    <div class="lang" data-lang-toggle><button data-l="zh">中</button><button data-l="en">EN</button></div>
+    <button class="btn-glow sm" data-enter><span data-i18n="nav.enter"></span><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+  </div>
+</header>
+
+<main id="landing">
+  <section class="hero" data-scene="hero">
+    <div class="hero-copy">
+      <div class="kicker"><span class="live"></span>SINGAPORE · <span data-stat="total">—</span> LISTINGS · LIVE MAP</div>
+      <h1><span class="line" data-i18n="hero.l1"></span><span class="line"><em data-i18n="hero.l2"></em></span></h1>
+      <p class="lede" data-i18n="hero.lede"></p>
+      <form class="ask" data-ask>
+        <span class="ask-icon"><svg viewBox="0 0 24 24"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M6 6l2 2M16 16l2 2M6 18l2-2M16 8l2-2"/></svg></span>
+        <input name="q" autocomplete="off" data-i18n-aria="ask.aria">
+        <button type="submit" class="btn-glow"><span data-i18n="ask.go"></span><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+      </form>
+      <div class="examples" data-examples></div>
+    </div>
+    <div class="hero-meta">
+      <div class="chip-stat"><b data-stat="sources">5</b><span data-i18n="meta.sources"></span></div>
+      <div class="chip-stat"><b>OneMap</b><span data-i18n="meta.onemap"></span></div>
+      <div class="chip-stat"><b data-stat="asr">0%</b><span data-i18n="meta.asr"></span></div>
+    </div>
+    <div class="scroll-cue"><span></span><i data-i18n="cue"></i></div>
+  </section>
+
+  <section class="chapter" data-scene="scan" id="scan">
+    <div class="copy">
+      <div class="cnum"><b>01</b><span data-i18n="ch.scan"></span></div>
+      <h2 data-i18n="s1.h"></h2>
+      <p data-i18n="s1.p"></p>
+      <dl class="stats">
+        <div><dt data-i18n="s1.total"></dt><dd data-count="total">0</dd></div>
+        <div><dt data-i18n="s1.coords"></dt><dd data-count="with_coords">0</dd></div>
+        <div><dt data-i18n="s1.date"></dt><dd data-stat="snapshot">—</dd></div>
+      </dl>
+      <div class="srcbar" data-srcbar></div>
+      <div class="legend-rent" data-legend><div class="lg-head"><span data-i18n="leg.rent"></span><small data-i18n="leg.note"></small></div><div class="lg-bar"></div><div class="lg-ticks"></div></div>
+    </div>
+  </section>
+
+  <section class="chapter" data-scene="funnel" id="funnel">
+    <div class="copy">
+      <div class="cnum"><b>02</b><span data-i18n="ch.funnel"></span></div>
+      <h2 data-i18n="s2.h"></h2>
+      <p data-i18n="s2.p"></p>
+      <div class="demo-req" data-i18n="s2.demo"></div>
+      <dl class="stats">
+        <div><dt data-i18n="s2.in"></dt><dd data-count="with_coords">0</dd></div>
+        <div><dt data-i18n="s2.pass"></dt><dd data-count="survivors">0</dd></div>
+        <div><dt data-i18n="s2.top"></dt><dd data-count="top">0</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="chapter" data-scene="commute" id="commute">
+    <div class="copy">
+      <div class="cnum"><b>03</b><span data-i18n="ch.commute"></span></div>
+      <h2 data-i18n="s3.h"></h2>
+      <p data-i18n="s3.p"></p>
+      <dl class="stats">
+        <div><dt data-i18n="s3.mae"></dt><dd><span data-stat="mae">—</span> <small data-i18n="unit.min"></small></dd></div>
+        <div><dt data-i18n="s3.avg"></dt><dd><span data-stat="avg_commute">—</span> <small data-i18n="unit.min"></small></dd></div>
+      </dl>
+      <div class="legend-rent" data-legend-commute><div class="lg-head"><span data-i18n="leg.commute"></span><small><span data-i18n="leg.to"></span> <span data-anchor></span></small></div><div class="lg-bar"></div><div class="lg-ticks"></div></div>
+    </div>
+  </section>
+
+  <section class="chapter" data-scene="evidence" id="evidence">
+    <div class="copy">
+      <div class="cnum"><b>04</b><span data-i18n="ch.evidence"></span></div>
+      <h2 data-i18n="s4.h"></h2>
+      <p data-i18n="s4.p"></p>
+      <dl class="stats">
+        <div><dt data-i18n="s4.rag"></dt><dd data-stat="rag">—</dd></div>
+        <div><dt data-i18n="s4.tasks"></dt><dd data-stat="tasks">—</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="chapter" data-scene="guard" id="guard">
+    <div class="copy">
+      <div class="cnum"><b>05</b><span data-i18n="ch.guard"></span></div>
+      <h2 data-i18n="s5.h"></h2>
+      <p data-i18n="s5.p"></p>
+      <dl class="stats">
+        <div><dt data-i18n="s5.asr"></dt><dd data-stat="asr">—</dd></div>
+        <div><dt data-i18n="s5.fpr"></dt><dd data-stat="fpr">—</dd></div>
+        <div><dt data-i18n="s5.learn"></dt><dd data-stat="learn">—</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="final" data-scene="cta" id="start">
+    <h2 data-i18n="final.h"></h2>
+    <p data-i18n="final.p"></p>
+    <form class="ask big" data-ask>
+      <span class="ask-icon"><svg viewBox="0 0 24 24"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M6 6l2 2M16 16l2 2M6 18l2-2M16 8l2-2"/></svg></span>
+      <input name="q" autocomplete="off" data-i18n-aria="ask.aria" data-i18n-ph="ask.focus">
+      <button type="submit" class="btn-glow"><span data-i18n="ask.go"></span><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+    </form>
+    <footer><span data-i18n="final.foot1"></span> <span data-stat="snapshot">—</span> <span data-i18n="final.foot2"></span></footer>
+  </section>
+</main>
+
+<!-- ============================================================ APP -->
+<div id="app" aria-hidden="true">
+  <div id="map"></div>
+
+  <div class="app-top">
+    <a class="app-brand" href="#" data-home data-i18n-title="app.home"><span class="mark"><i></i></span><span class="word">Lumen</span></a>
+    <div class="lang" data-lang-toggle><button data-l="zh">中</button><button data-l="en">EN</button></div>
+  </div>
+  <div class="req-bar" id="req"></div>
+
+  <section class="panel left" id="chatPanel">
+    <div class="panel-head">
+      <div class="ph-title"><span class="agent-orb"></span><div><b data-i18n="app.agent"></b><small id="status"></small></div></div>
+      <button class="icon-btn" id="newBtn" data-i18n-title="app.new"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></button>
+    </div>
+    <div class="thread" id="thread"></div>
+    <div class="composer">
+      <div class="sugs" id="sugs"></div>
+      <form class="box" id="composer">
+        <textarea id="input" rows="1" data-i18n-ph="app.placeholder"></textarea>
+        <button class="send" id="sendBtn" type="submit" data-i18n-aria="app.send"><svg viewBox="0 0 24 24"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
+      </form>
+      <div class="hint"><span data-i18n="app.hint1"></span><span data-i18n="app.hint2"></span></div>
+    </div>
+  </section>
+
+  <section class="panel right" id="sidePanel">
+    <div class="seg" id="tabs"></div>
+    <div class="pane on" id="p-list"></div>
+    <div class="pane" id="p-msgs"></div>
+    <div class="pane" id="p-mem"></div>
+    <div class="pane" id="p-trace"></div>
+    <div class="pane" id="p-eval"></div>
+  </section>
+  <button class="panel-toggle" id="sideToggle" data-i18n-title="app.toggle"><svg viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></svg></button>
+
+  <div class="map-chip" id="mapchip"></div>
+  <div class="legend" id="legend"></div>
+  <div class="routecard" id="routecard"></div>
+</div>
+
+<div class="tip" id="tip"></div>
+<div class="flip-ghost" id="flipGhost"></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script src="/static/app.js?v=23"></script>
+<script src="/static/landing.js?v=23"></script>
+</body>
+</html>

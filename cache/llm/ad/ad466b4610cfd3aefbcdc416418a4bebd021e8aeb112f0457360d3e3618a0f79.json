@@ -1,0 +1,1 @@
+{"task": "rag_grade:v1", "model": "gemini-3.5-flash-lite", "text": "{\n  \"relevant_ids\": [\n    \"iras-stamp-duty-lease#1\"\n  ],\n  \"enough\": true,\n  \"missing\": \"\"\n}", "parsed": {"relevant_ids": ["iras-stamp-duty-lease#1"], "enough": true, "missing": ""}, "tokens_in": 1044, "tokens_out": 40}

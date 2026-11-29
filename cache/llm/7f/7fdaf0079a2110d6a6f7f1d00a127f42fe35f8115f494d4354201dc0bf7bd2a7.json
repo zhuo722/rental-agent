@@ -1,0 +1,1 @@
+{"task": "intent:v1", "model": "gemini-3.5-flash-lite", "text": "{\n  \"intents\": [\n    \"other\"\n  ],\n  \"confidence\": 0.9,\n  \"listing_refs\": []\n}", "parsed": {"intents": ["other"], "confidence": 0.9, "listing_refs": []}, "tokens_in": 537, "tokens_out": 36}

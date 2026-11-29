@@ -1,0 +1,1 @@
+{"task": "rag_grade:v1", "model": "gemini-3.5-flash-lite", "text": "{\n  \"relevant_ids\": [\n    \"pdpc-nric#1\",\n    \"pdpc-nric#2\",\n    \"pdpc-nric#3\"\n  ],\n  \"enough\": true,\n  \"missing\": \"\"\n}", "parsed": {"relevant_ids": ["pdpc-nric#1", "pdpc-nric#2", "pdpc-nric#3"], "enough": true, "missing": ""}, "tokens_in": 1585, "tokens_out": 60}

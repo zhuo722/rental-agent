@@ -1,0 +1,1 @@
+{"task": "rag_rewrite:v1", "model": "gemini-3.5-flash-lite", "text": "{\n  \"queries\": [\n    \"illegal income documents rental Singapore\",\n    \"fake payslip consequences tenancy Singapore\"\n  ]\n}", "parsed": {"queries": ["illegal income documents rental Singapore", "fake payslip consequences tenancy Singapore"]}, "tokens_in": 81, "tokens_out": 31}

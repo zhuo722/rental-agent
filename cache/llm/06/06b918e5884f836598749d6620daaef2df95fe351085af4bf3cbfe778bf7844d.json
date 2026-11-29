@@ -1,0 +1,1 @@
+{"task": "rag_plan:v1", "model": "gemini-3.5-flash-lite", "text": "{\"queries\": [\"agent follow up message template\", \"how to chase property agent singapore\", \"polite tenant message to agent\"]}", "parsed": {"queries": ["agent follow up message template", "how to chase property agent singapore", "polite tenant message to agent"]}, "tokens_in": 40, "tokens_out": 26}

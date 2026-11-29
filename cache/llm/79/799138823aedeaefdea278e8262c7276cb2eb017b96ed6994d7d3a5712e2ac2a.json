@@ -1,0 +1,1 @@
+{"task": "rag_grade:v1", "model": "gemini-3.5-flash-lite", "text": "{\n  \"relevant_ids\": [\n    \"ura-min-rental-period#1\"\n  ],\n  \"enough\": true,\n  \"missing\": \"\"\n}", "parsed": {"relevant_ids": ["ura-min-rental-period#1"], "enough": true, "missing": ""}, "tokens_in": 1347, "tokens_out": 40}

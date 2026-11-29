@@ -1,0 +1,483 @@
+{
+ "meta": {
+  "source": "OneMap / data.gov.sg / hand-collected (2026-11)",
+  "copied_on": "2026-11-28"
+ },
+ "items": [
+  {
+   "name": "Commonwealth Crescent Market",
+   "lat": 1.3069,
+   "lng": 103.80037
+  },
+  {
+   "name": "Tiong Bahru Market",
+   "lat": 1.28479,
+   "lng": 103.83218
+  },
+  {
+   "name": "Golden Mile Food Centre",
+   "lat": 1.30314,
+   "lng": 103.86388
+  },
+  {
+   "name": "Dunman Food Centre",
+   "lat": 1.30942,
+   "lng": 103.90183
+  },
+  {
+   "name": "Beo Crescent Market",
+   "lat": 1.28883,
+   "lng": 103.82735
+  },
+  {
+   "name": "Newton Food Centre",
+   "lat": 1.31192,
+   "lng": 103.83957
+  },
+  {
+   "name": "Adam Road Food Centre",
+   "lat": 1.32416,
+   "lng": 103.81417
+  },
+  {
+   "name": "Kallang Estate Fresh Market and Food Centre",
+   "lat": 1.30734,
+   "lng": 103.88402
+  },
+  {
+   "name": "People's Park Food Centre",
+   "lat": 1.28486,
+   "lng": 103.84258
+  },
+  {
+   "name": "North Bridge Road Market",
+   "lat": 1.30563,
+   "lng": 103.86391
+  },
+  {
+   "name": "Holland Village Market and Food Centre",
+   "lat": 1.31107,
+   "lng": 103.79488
+  },
+  {
+   "name": "Chomp Chomp Food Centre",
+   "lat": 1.36423,
+   "lng": 103.86653
+  },
+  {
+   "name": "Marine Terrace Blk 50A",
+   "lat": 1.30573,
+   "lng": 103.91574
+  },
+  {
+   "name": "Marine Parade Central Blk 84",
+   "lat": 1.3023,
+   "lng": 103.90634
+  },
+  {
+   "name": "Market Street Hawker Centre",
+   "lat": 1.2839,
+   "lng": 103.85001
+  },
+  {
+   "name": "Mei Chin Road Market",
+   "lat": 1.29324,
+   "lng": 103.8029
+  },
+  {
+   "name": "New Upper Changi Road Blk 208B",
+   "lat": 1.32478,
+   "lng": 103.93057
+  },
+  {
+   "name": "New Upper Changi Road Blk 58",
+   "lat": 1.3242,
+   "lng": 103.94113
+  },
+  {
+   "name": "Old Airport Road Food Centre",
+   "lat": 1.30825,
+   "lng": 103.88581
+  },
+  {
+   "name": "Albert Centre",
+   "lat": 1.3011,
+   "lng": 103.85412
+  },
+  {
+   "name": "Redhill Market",
+   "lat": 1.28784,
+   "lng": 103.81835
+  },
+  {
+   "name": "Redhill Food Centre",
+   "lat": 1.28731,
+   "lng": 103.81831
+  },
+  {
+   "name": "Sims Vista Market and Food Centre",
+   "lat": 1.31704,
+   "lng": 103.87931
+  },
+  {
+   "name": "Chinatown Complex",
+   "lat": 1.28227,
+   "lng": 103.84324
+  },
+  {
+   "name": "Telok Blangah Food Centre",
+   "lat": 1.27336,
+   "lng": 103.80762
+  },
+  {
+   "name": "Telok Blangah Market",
+   "lat": 1.27389,
+   "lng": 103.8079
+  },
+  {
+   "name": "Telok Blangah Rise Market",
+   "lat": 1.27276,
+   "lng": 103.82236
+  },
+  {
+   "name": "Toa Payoh Vista Market",
+   "lat": 1.33455,
+   "lng": 103.852
+  },
+  {
+   "name": "Toa Payoh West Market and Food Court",
+   "lat": 1.3381,
+   "lng": 103.84473
+  },
+  {
+   "name": "11 Telok Blangah Crescent Market and Food Centre",
+   "lat": 1.27737,
+   "lng": 103.81865
+  },
+  {
+   "name": "Tanjong Pagar Plaza Market and Food Centre",
+   "lat": 1.27661,
+   "lng": 103.84316
+  },
+  {
+   "name": "Toa Payoh Lorong 4 Blk 93",
+   "lat": 1.33847,
+   "lng": 103.84951
+  },
+  {
+   "name": "Kim Keat Palm Market and Food Centre",
+   "lat": 1.33538,
+   "lng": 103.857
+  },
+  {
+   "name": "Toa Payoh Lorong 5 Blk 75",
+   "lat": 1.33602,
+   "lng": 103.85296
+  },
+  {
+   "name": "Shunfu Mart",
+   "lat": 1.35203,
+   "lng": 103.83696
+  },
+  {
+   "name": "Kebun Baru Market and Food Centre",
+   "lat": 1.3668,
+   "lng": 103.83915
+  },
+  {
+   "name": "Teck Ghee Square",
+   "lat": 1.36265,
+   "lng": 103.85529
+  },
+  {
+   "name": "Chong Boon Market and Food Centre",
+   "lat": 1.36825,
+   "lng": 103.85636
+  },
+  {
+   "name": "Cheng San Market and Cooked Food Centre",
+   "lat": 1.37277,
+   "lng": 103.85446
+  },
+  {
+   "name": "Mayflower Market",
+   "lat": 1.37453,
+   "lng": 103.83918
+  },
+  {
+   "name": "Ang Mo Kio 628 Market",
+   "lat": 1.38099,
+   "lng": 103.84063
+  },
+  {
+   "name": "Blk 724 Ang Mo Kio Market",
+   "lat": 1.37217,
+   "lng": 103.84651
+  },
+  {
+   "name": "Kebun Baru Food Centre",
+   "lat": 1.3672,
+   "lng": 103.84002
+  },
+  {
+   "name": "Bedok North Street 1 Blk 216",
+   "lat": 1.32706,
+   "lng": 103.93322
+  },
+  {
+   "name": "Kaki Bukit 511 Market and Food Centre",
+   "lat": 1.33322,
+   "lng": 103.93058
+  },
+  {
+   "name": "Bedok North Street 3 Blk 538",
+   "lat": 1.33207,
+   "lng": 103.92462
+  },
+  {
+   "name": "85 Fengshan Centre",
+   "lat": 1.332,
+   "lng": 103.93877
+  },
+  {
+   "name": "Bedok Reservoir Road Blk 630",
+   "lat": 1.33277,
+   "lng": 103.91419
+  },
+  {
+   "name": "Bedok South Road Blk 16",
+   "lat": 1.3205,
+   "lng": 103.93547
+  },
+  {
+   "name": "Bendemeer Market and Food Centre",
+   "lat": 1.31922,
+   "lng": 103.86302
+  },
+  {
+   "name": "Tekka Centre",
+   "lat": 1.30619,
+   "lng": 103.85059
+  },
+  {
+   "name": "Aljunied Market and Food Centre (Blk 117)",
+   "lat": 1.32065,
+   "lng": 103.88702
+  },
+  {
+   "name": "Bukit Merah Central Food Centre",
+   "lat": 1.28366,
+   "lng": 103.81707
+  },
+  {
+   "name": "Bukit Merah View Market and Food Centre",
+   "lat": 1.2855,
+   "lng": 103.82182
+  },
+  {
+   "name": "Alexandra Village Food Centre",
+   "lat": 1.28631,
+   "lng": 103.80449
+  },
+  {
+   "name": "Pek Kio Market and Food Centre",
+   "lat": 1.31613,
+   "lng": 103.85023
+  },
+  {
+   "name": "80 Circuit Road Market and Food Centre",
+   "lat": 1.32783,
+   "lng": 103.8871
+  },
+  {
+   "name": "Circuit Road Blk 79/79A",
+   "lat": 1.3266,
+   "lng": 103.88505
+  },
+  {
+   "name": "Circuit Road Blk 89",
+   "lat": 1.32358,
+   "lng": 103.88544
+  },
+  {
+   "name": "Clementi Ave 2 Market and Food Centre",
+   "lat": 1.31437,
+   "lng": 103.77081
+  },
+  {
+   "name": "Clementi Ave 3 Blk 448",
+   "lat": 1.31332,
+   "lng": 103.76452
+  },
+  {
+   "name": "Clementi West Street 2 Blk 726",
+   "lat": 1.30381,
+   "lng": 103.76425
+  },
+  {
+   "name": "Empress Road Market and Food Centre",
+   "lat": 1.31624,
+   "lng": 103.80564
+  },
+  {
+   "name": "Eunos Crescent Blk 4A",
+   "lat": 1.32033,
+   "lng": 103.90426
+  },
+  {
+   "name": "Geylang Bahru Market and Food Centre",
+   "lat": 1.32146,
+   "lng": 103.87001
+  },
+  {
+   "name": "Geylang Serai Market",
+   "lat": 1.31674,
+   "lng": 103.89823
+  },
+  {
+   "name": "Ghim Moh Market and Food Centre",
+   "lat": 1.311,
+   "lng": 103.78823
+  },
+  {
+   "name": "Haig Road Market and Food Centre",
+   "lat": 1.31511,
+   "lng": 103.89559
+  },
+  {
+   "name": "Havelock Road Cooked Food Centre",
+   "lat": 1.28797,
+   "lng": 103.82962
+  },
+  {
+   "name": "Holland Drive Market and Food Centre",
+   "lat": 1.30812,
+   "lng": 103.79277
+  },
+  {
+   "name": "Kovan Hougang Market and Food Centre",
+   "lat": 1.35908,
+   "lng": 103.88606
+  },
+  {
+   "name": "Jalan Batu Hawker Centre",
+   "lat": 1.30236,
+   "lng": 103.88391
+  },
+  {
+   "name": "Hougang 105 Hainanese Village Centre",
+   "lat": 1.35408,
+   "lng": 103.89013
+  },
+  {
+   "name": "Blk 112 Jalan Bukit Merah Market and Food Centre",
+   "lat": 1.28,
+   "lng": 103.82601
+  },
+  {
+   "name": "ABC Brickworks Market and Food Centre",
+   "lat": 1.28688,
+   "lng": 103.80813
+  },
+  {
+   "name": "Kukoh 21 Food Centre",
+   "lat": 1.28823,
+   "lng": 103.83993
+  },
+  {
+   "name": "Toa Payoh Lorong 8 Blk 210",
+   "lat": 1.34026,
+   "lng": 103.8544
+  },
+  {
+   "name": "Upper Boon Keng Market and Food Centre",
+   "lat": 1.31503,
+   "lng": 103.87162
+  },
+  {
+   "name": "Ayer Rajah Food Centre",
+   "lat": 1.3118,
+   "lng": 103.75975
+  },
+  {
+   "name": "Hong Lim Food Centre",
+   "lat": 1.2853,
+   "lng": 103.84582
+  },
+  {
+   "name": "Whampoa Food Centre (Blk 90)",
+   "lat": 1.32306,
+   "lng": 103.855
+  },
+  {
+   "name": "Whampoa Market (Blk 91/92)",
+   "lat": 1.32343,
+   "lng": 103.85406
+  },
+  {
+   "name": "Margaret Drive Hawker Centre",
+   "lat": 1.29749,
+   "lng": 103.80469
+  },
+  {
+   "name": "Woodleigh Village Hawker Centre",
+   "lat": 1.33979,
+   "lng": 103.87201
+  },
+  {
+   "name": "Amoy Street Food Centre",
+   "lat": 1.27923,
+   "lng": 103.84662
+  },
+  {
+   "name": "Pasir Panjang Food Centre",
+   "lat": 1.27592,
+   "lng": 103.79141
+  },
+  {
+   "name": "Bedok Food Centre",
+   "lat": 1.32035,
+   "lng": 103.95548
+  },
+  {
+   "name": "Zion Riverside Food Centre",
+   "lat": 1.29234,
+   "lng": 103.83119
+  },
+  {
+   "name": "Maxwell Food Centre",
+   "lat": 1.28033,
+   "lng": 103.84475
+  },
+  {
+   "name": "Teck Ghee Court",
+   "lat": 1.36411,
+   "lng": 103.84824
+  },
+  {
+   "name": "East Coast Lagoon Food Village",
+   "lat": 1.30726,
+   "lng": 103.9348
+  },
+  {
+   "name": "Serangoon Garden Market",
+   "lat": 1.36309,
+   "lng": 103.86672
+  },
+  {
+   "name": "Sembawang Hills Food Centre",
+   "lat": 1.37232,
+   "lng": 103.82902
+  },
+  {
+   "name": "Tanglin Halt Market",
+   "lat": 1.30054,
+   "lng": 103.79774
+  },
+  {
+   "name": "Berseh Food Centre",
+   "lat": 1.30734,
+   "lng": 103.85689
+  }
+ ]
+}

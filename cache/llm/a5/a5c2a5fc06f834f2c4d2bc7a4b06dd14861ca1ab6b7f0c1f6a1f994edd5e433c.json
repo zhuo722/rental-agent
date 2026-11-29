@@ -1,0 +1,1 @@
+{"task": "rag_rewrite:v1", "model": "gemini-3.5-flash-lite", "text": "{\"queries\": [\"Singapore landlord reviews\", \"tenant review platform Singapore\", \"how to check landlord background Singapore\"]}", "parsed": {"queries": ["Singapore landlord reviews", "tenant review platform Singapore", "how to check landlord background Singapore"]}, "tokens_in": 89, "tokens_out": 22}

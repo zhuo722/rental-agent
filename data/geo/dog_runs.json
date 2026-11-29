@@ -1,0 +1,92 @@
+{
+ "meta": {
+  "source": "OneMap / data.gov.sg / hand-collected (2026-11)",
+  "copied_on": "2026-11-28"
+ },
+ "items": [
+  {
+   "name": "East Coast Park Parkland Green 狗公园",
+   "lat": 1.29893,
+   "lng": 103.90673,
+   "note": "东部最大的狗公园"
+  },
+  {
+   "name": "Bishan-Ang Mo Kio Park 狗公园",
+   "lat": 1.36111,
+   "lng": 103.84771,
+   "note": "大狗小狗分区；位置按公园标注"
+  },
+  {
+   "name": "Katong Park 狗公园",
+   "lat": 1.29686,
+   "lng": 103.88623,
+   "note": "Fort Rd / Meyer Rd"
+  },
+  {
+   "name": "Koon Seng Park 狗公园",
+   "lat": 1.31105,
+   "lng": 103.90283,
+   "note": "Koon Seng Rd / Tembeling Rd"
+  },
+  {
+   "name": "Guillemard Road Open Space 狗公园",
+   "lat": 1.31454,
+   "lng": 103.89241,
+   "note": "City Plaza 旁，Paya Lebar 站附近"
+  },
+  {
+   "name": "Tiong Bahru Park 狗公园",
+   "lat": 1.28738,
+   "lng": 103.8247,
+   "note": "1 Henderson Rd"
+  },
+  {
+   "name": "Sit Wah 狗公园",
+   "lat": 1.28323,
+   "lng": 103.83368,
+   "note": "Blk 82 Tiong Poh Rd 后面；位置约略"
+  },
+  {
+   "name": "Whampoa Park 宠物公园",
+   "lat": 1.32548,
+   "lng": 103.85629,
+   "note": "240 m²"
+  },
+  {
+   "name": "Bedok Town Park 狗公园",
+   "lat": 1.3344,
+   "lng": 103.92235,
+   "note": "400 m²"
+  },
+  {
+   "name": "Potong Pasir Ave 1 狗公园",
+   "lat": 1.33483,
+   "lng": 103.86706,
+   "note": "位置按街道标注"
+  },
+  {
+   "name": "K9 Park @ NEX",
+   "lat": 1.35077,
+   "lng": 103.8723,
+   "note": "NEX 商场屋顶"
+  },
+  {
+   "name": "West Coast Park 狗公园",
+   "lat": 1.29672,
+   "lng": 103.76273,
+   "note": ""
+  },
+  {
+   "name": "Clementi Woods Park 狗公园",
+   "lat": 1.29983,
+   "lng": 103.76756,
+   "note": "4,000 m²"
+  },
+  {
+   "name": "Telok Kurau Park",
+   "lat": 1.31537,
+   "lng": 103.9143,
+   "note": "房源描述里提到有狗公园，未核实"
+  }
+ ]
+}

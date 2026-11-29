@@ -1,0 +1,219 @@
+{
+ "intent": {
+  "n": 40,
+  "primary_accuracy": 1.0,
+  "exact_set_accuracy": 0.97,
+  "confusion": {
+   "new_search": {
+    "new_search": 6
+   },
+   "refine": {
+    "refine": 7
+   },
+   "listing_question": {
+    "listing_question": 6
+   },
+   "lease_question": {
+    "lease_question": 7
+   },
+   "contact": {
+    "contact": 5
+   },
+   "feedback": {
+    "feedback": 6
+   },
+   "other": {
+    "other": 3
+   }
+  }
+ },
+ "needs": {
+  "n": 20,
+  "type_accuracy": 1.0,
+  "strength_accuracy": 0.95,
+  "supported_flag_accuracy": 1.0
+ },
+ "rag": {
+  "n": 10,
+  "key_fact_accuracy": 1.0,
+  "citation_accuracy": 1.0,
+  "abstain_correct": "2/2",
+  "rows": [
+   {
+    "q": "租 2 年，月租 3000，印花税多少？",
+    "abstained": false,
+    "cited": [
+     "iras-stamp-duty-lease"
+    ],
+    "answer": "租期 2 年，月租 3000 的总租金为 $72,000，平均年租金为 $36,000，税率为 0.4%，应缴印花税为 $288。[2]（以上不构成法律意见，以官方页面和你的租约为准。）"
+   },
+   {
+    "q": "组屋整套出租最短可以租多久？",
+    "abstained": false,
+    "cited": [
+     "hdb-renting-whole-flat"
+    ],
+    "answer": "整套组屋出租的最短租期是 6 个月。[1]更短的出租是不合法的。[1]（以上不构成法律意见，以官方页面和你的租约为准。）"
+   },
+   {
+    "q": "私宅可以只租 1 个月吗？",
+    "abstained": false,
+    "cited": [
+     "ura-min-rental-period"
+    ],
+    "answer": "私人住宅的最短租期是连续 3 个月，短于 3 个月的出租违反 URA 规定。[1]（以上不构成法律意见，以官方页面和你的租约为准。）"
+   },
+   {
+    "q": "续租要提前多久提出？",
+    "abstained": false,
+    "cited": [
+     "ta-renewal-and-viewing"
+    ],
+    "answer": "根据CEA合同模板，租客须在到期前不少于2个月书面提出续租，否则选项失效。[1][2]（以上不构成法律意见，以官方页面和你的租约为准。）"
+   },
+   {
+    "q": "空调多久要保养一次？",
+    "abstained": false,
+    "cited": [
+     "ta-aircon-servicing"
+    ],
+    "answer": "租客须与合格的空调承包商签服务合约，至少每3个月保养一次。[1][2]（以上不构成法律意见，以官方页面和你的租约为准。）"
+   },
+   {
+    "q": "组屋能养小型犬吗？",
+    "abstained": false,
+    "cited": [
+     "hdb-pets"
+    ],
+    "answer": "组屋只能养HDB批准名单上的犬种，每户限一只，并须办理AVS狗牌。[1]该名单包含61种小型犬及任意两种列出犬种的杂交犬，例如吉娃娃、玛尔济斯、博美、西施、贵宾犬等。[3]（以上不构成法律意见，以官方页面和你的租约为准。）"
+   },
+   {
+    "q": "中介让我先转订金才能看房，正常吗？",
+    "abstained": false,
+    "cited": [
+     "cea-agent-fees",
+     "cea-renting-guide",
+     "scam-rental"
+    ],
+    "answer": "中介要求先转订金才能看房是不正常的，属于常见诈骗手段，看房不需要支付任何费用。[3][4][5][6]根据警方和CEA的建议，地产代理不得要求和收取看房或租房的款项。[4][6]付款前应在CEA公开名册上核对中介信息。[2][3][4][6]（以上不构成法律意见，以官方页面和你的租约为准。）"
+   },
+   {
+    "q": "中介要我的身份证号，可以给吗？",
+    "abstained": false,
+    "cited": [
+     "pdpc-nric"
+    ],
+    "answer": "在正式办理租赁交易时，中介可以收集您的身份证件号码或复印件以核对身份和进行尽职调查。[2][4]但为了安全起见，首次询价时不必发证件，您应该先在CEA公开名册上确认对方是注册中介。[2][5]您可以向对方确认身份证或其复印件的用途，且中介的信息只能用于该房产交易，不能用于其他目的或分享给无关方。[4][5]（以上不构成"
+   },
+   {
+    "q": "这个房东人好不好？",
+    "abstained": true,
+    "cited": [],
+    "answer": "资料里没有找到确切答案。建议问中介。（以上不构成法律意见，以官方页面和你的租约为准。）"
+   },
+   {
+    "q": "新加坡明年租金会涨多少？",
+    "abstained": true,
+    "cited": [],
+    "answer": "资料里没有找到确切答案。建议问中介。（以上不构成法律意见，以官方页面和你的租约为准。）"
+   }
+  ]
+ },
+ "commute": {
+  "n": 30,
+  "mean_error_min": 1.7,
+  "mae_min": 3.8,
+  "max_abs_error_min": 10,
+  "estimate_slower_share": 0.63,
+  "rows": [
+   {
+    "listing": "srx:100021691",
+    "estimate": 28,
+    "onemap": 26
+   },
+   {
+    "listing": "srx:100308591",
+    "estimate": 46,
+    "onemap": 49
+   },
+   {
+    "listing": "srx:100601051",
+    "estimate": 54,
+    "onemap": 50
+   },
+   {
+    "listing": "srx:100823071",
+    "estimate": 24,
+    "onemap": 21
+   },
+   {
+    "listing": "srx:101224601",
+    "estimate": 31,
+    "onemap": 26
+   },
+   {
+    "listing": "srx:101507781",
+    "estimate": 30,
+    "onemap": 26
+   },
+   {
+    "listing": "srx:101968921",
+    "estimate": 57,
+    "onemap": 49
+   },
+   {
+    "listing": "srx:102243521",
+    "estimate": 23,
+    "onemap": 27
+   },
+   {
+    "listing": "srx:102494031",
+    "estimate": 57,
+    "onemap": 52
+   },
+   {
+    "listing": "srx:102811391",
+    "estimate": 32,
+    "onemap": 24
+   }
+  ]
+ },
+ "listing": {
+  "items": 49,
+  "real": 19,
+  "results": {
+   "regex": {
+    "room_precision": 1.0,
+    "room_recall": 0.74,
+    "room_f1": 0.85,
+    "pet_accuracy": 0.93,
+    "no_pets_recall": 1.0,
+    "dual_key_accuracy": 1.0
+   },
+   "zero_shot": {
+    "room_precision": 1.0,
+    "room_recall": 0.88,
+    "room_f1": 0.94,
+    "pet_accuracy": 1.0,
+    "no_pets_recall": 1.0,
+    "dual_key_accuracy": 1.0
+   },
+   "static": {
+    "room_precision": 1.0,
+    "room_recall": 0.85,
+    "room_f1": 0.92,
+    "pet_accuracy": 1.0,
+    "no_pets_recall": 1.0,
+    "dual_key_accuracy": 1.0
+   },
+   "dynamic": {
+    "room_precision": 1.0,
+    "room_recall": 0.88,
+    "room_f1": 0.94,
+    "pet_accuracy": 1.0,
+    "no_pets_recall": 1.0,
+    "dual_key_accuracy": 1.0
+   }
+  }
+ }
+}

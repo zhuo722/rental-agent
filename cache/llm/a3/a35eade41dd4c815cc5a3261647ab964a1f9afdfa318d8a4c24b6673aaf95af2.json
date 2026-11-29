@@ -1,0 +1,1 @@
+{"task": "rag_answer:v1", "model": "gemini-3.5-flash-lite", "text": "{\n  \"sentences\": [\n    {\n      \"text\": \"租客须与合格的空调承包商签服务合约，至少每3个月保养一次。\",\n      \"cite\": [1, 2]\n    }\n  ],\n  \"abstain\": false\n}", "parsed": {"sentences": [{"text": "租客须与合格的空调承包商签服务合约，至少每3个月保养一次。", "cite": [1, 2]}], "abstain": false, "ask_who": ""}, "tokens_in": 309, "tokens_out": 62}
