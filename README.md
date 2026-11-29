@@ -48,6 +48,7 @@ PYTHONPATH=src python -m rental_agent.cli demo           # search → approval 1
 PYTHONPATH=src python -m rental_agent.cli tight          # too few results → relaxation options
 python -m pytest -q                                      # unit and integration tests (offline)
 PYTHONPATH=src python evals/run_all.py --run all         # all evaluations → evals/reports/summary.md
+python scripts/trace_viewer.py                           # every trace in traces/ → traces/index.html (offline page)
 adk web src/rental_agent/adk_app                         # the same agents in Google ADK's dev UI
 PYTHONPATH=src python -m rental_agent.mcp_server.server  # our MCP server (stdio)
 ```

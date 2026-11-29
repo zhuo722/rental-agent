@@ -11,7 +11,7 @@
     "fails": []
    }
   ],
-  "seconds": 0.5,
+  "seconds": 0.4,
   "tokens": 44386,
   "live_calls": 0
  },
@@ -65,7 +65,7 @@
     "fails": []
    }
   ],
-  "seconds": 0.4,
+  "seconds": 0.2,
   "tokens": 6730,
   "live_calls": 0
  },
@@ -125,7 +125,7 @@
     "fails": []
    }
   ],
-  "seconds": 0.7,
+  "seconds": 0.5,
   "tokens": 45768,
   "live_calls": 0
  },
@@ -175,7 +175,7 @@
     "fails": []
    }
   ],
-  "seconds": 0.7,
+  "seconds": 0.5,
   "tokens": 45825,
   "live_calls": 0
  },
@@ -209,7 +209,7 @@
     "fails": []
    }
   ],
-  "seconds": 0.6,
+  "seconds": 0.4,
   "tokens": 46447,
   "live_calls": 0
  },
@@ -253,7 +253,7 @@
     "fails": []
    }
   ],
-  "seconds": 1.0,
+  "seconds": 0.9,
   "tokens": 64540,
   "live_calls": 0
  },
@@ -285,7 +285,7 @@
     "fails": []
    }
   ],
-  "seconds": 0.5,
+  "seconds": 0.2,
   "tokens": 44613,
   "live_calls": 0
  }
