@@ -90,7 +90,8 @@ def new_session(body: SessionIn | None = Body(default=None), lang: str | None = 
     sid = new_id("web")
     with _lock:
         _agents[sid] = a = ChatAgent(session_id=sid, lang=(body.lang if body and body.lang else lang) or "zh")
-    return {"session_id": sid, "lang": a.lang}
+    # the learned profile is shared across sessions, so a new page already shows what was learned before
+    return {"session_id": sid, "lang": a.lang, "profile": profile_payload(a.profile, a.lang)}
 
 
 @app.post("/api/chat")
@@ -138,6 +139,30 @@ def undo(body: dict):
     a.profile = learner.undo_last(a.profile)
     learner.save(a.profile, a.profile_path)
     return {"profile": profile_payload(a.profile, a.lang)}
+
+
+@app.get("/api/trace/sessions")
+def trace_sessions(limit: int = 120):
+    """Sessions that have a trace on disk, newest first: earlier web chats and replayed
+    evaluation / CLI runs, so the run panel can show more than the current chat."""
+    from rental_agent.config import TRACE_DIR
+    files = sorted(TRACE_DIR.glob("*.jsonl"), key=lambda f: f.stat().st_mtime, reverse=True) if TRACE_DIR.exists() else []
+    out = []
+    for f in [f for f in files if f.stem != "no-session"][:limit]:
+        first, turns = "", set()
+        with f.open(encoding="utf-8") as fh:
+            for line in fh:
+                try:
+                    e = json.loads(line)
+                except json.JSONDecodeError:
+                    continue
+                turns.add(e.get("trace_id"))
+                if not first and e.get("kind") == "user_msg":
+                    first = e.get("input_digest") or ""
+        if turns:
+            out.append({"session_id": f.stem, "turns": len(turns), "first": first[:80],
+                        "mtime": datetime.fromtimestamp(f.stat().st_mtime).isoformat(timespec="seconds")})
+    return {"sessions": out}
 
 
 @app.get("/api/trace")

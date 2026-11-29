@@ -195,6 +195,7 @@ async function send(text){
     const pre=ff.prefix.trim();
     if(pre?text.startsWith(pre)&&text.length>pre.length:text.length<=12&&!/[？?。!！，,]/.test(text)) text+=ff.suffix; }
   if(!S.sid) await startSession(true);
+  S.traceSid=null;
   $("#input").value=""; autosize(); addUser(text); $("#sugs").innerHTML=""; setBusy(true);
   const live=addAgent(`<div class="live-run"><div class="spin"></div><span>${t("run.working")}</span></div><div class="run open"><div class="steps" style="display:block"></div></div>`);
   const since=new Date(Date.now()-1500).toISOString(), seen=new Set(), groups={}; let inflight=false;
@@ -424,17 +425,32 @@ function renderMem(){
 
 /* ================================================================ trace */
 const uiTitle=es=>es.some(e=>e.kind==="approval_event"&&e.name==="shortlist")?t("tr.ui1"):es.some(e=>e.kind==="approval_event"&&e.name==="send_message")?t("tr.ui2"):es.some(e=>e.name==="relax")?t("tr.uiR"):t("tr.ui");
+/* which session the run panel shows: the user's pick, else this chat, else the latest earlier one */
+const TR_GROUPS=[["web_","tr.g.web"],["task-","tr.g.task"],["rt-","tr.g.rt"],["cli_","tr.g.cli"]];
+const trGroup=id=>(TR_GROUPS.find(([p])=>id.startsWith(p))||["","tr.g.other"])[1];
+function tracePicker(list,cur){
+  const opt=x=>`<option value="${esc(x.session_id)}"${x.session_id===cur?" selected":""}>${esc(x.first||x.session_id)} · ${t("tr.turns",{n:x.turns})}</option>`;
+  const others=list.filter(x=>x.session_id!==S.sid);
+  const groups=[...TR_GROUPS.map(g=>g[1]),"tr.g.other"].map(g=>[g,others.filter(x=>trGroup(x.session_id)===g)]).filter(([,xs])=>xs.length);
+  return `<div class="trpick"><label>${t("tr.pick")}</label><select id="trSel"><option value="${esc(S.sid)}"${cur===S.sid?" selected":""}>${t("tr.current")}</option>${groups.map(([g,xs])=>`<optgroup label="${esc(t(g))}">${xs.map(opt).join("")}</optgroup>`).join("")}</select></div>`;
+}
 async function renderTrace(){
-  if(!S.sid) return; const r=await api(`/api/trace?session_id=${S.sid}`), ev=r.events;
-  if(!ev.length){ $("#p-trace").innerHTML=`<div class="empty"><div class="big">${ic("act")}</div><div>${t("tr.empty")}</div></div>`; return; }
+  if(!S.sid) return;
+  let list=[]; try{ list=(await api("/api/trace/sessions")).sessions; }catch(_){}
+  let sid=S.traceSid||S.sid, r=await api(`/api/trace?session_id=${encodeURIComponent(sid)}`);
+  if(!S.traceSid&&!r.events.length){ const prev=list.find(x=>x.session_id!==S.sid&&x.session_id.startsWith("web_"))||list.find(x=>x.session_id!==S.sid);
+    if(prev){ sid=prev.session_id; r=await api(`/api/trace?session_id=${encodeURIComponent(sid)}`); } }
+  const ev=r.events, pick=tracePicker(list,sid), note=sid!==S.sid?`<div class="trnote">${t("tr.other",{id:esc(sid)})}</div>`:"";
+  const bind=()=>{ const sel=$("#trSel"); if(sel) sel.onchange=()=>{ S.traceSid=sel.value===S.sid?null:sel.value; renderTrace(); }; };
+  if(!ev.length){ $("#p-trace").innerHTML=pick+`<div class="empty"><div class="big">${ic("act")}</div><div>${t("tr.empty")}</div></div>`; bind(); return; }
   const llm=ev.filter(e=>e.kind==="llm_call"), tok=llm.reduce((a,e)=>a+(e.tokens_in||0)+(e.tokens_out||0),0);
   const turns={}; ev.forEach(e=>(turns[e.trace_id]=turns[e.trace_id]||[]).push(e));
   const col=e=>e.kind==="llm_call"?"#6e56cf":e.kind==="guardrail"?(e.status==="blocked"?"#e5484d":"#12a150"):e.kind==="agent_call"?"#2f5bff":e.kind.startsWith("approval")?"#ef6119":"#a6abb3";
-  $("#p-trace").innerHTML=`<div class="kpis"><div class="kpi"><span>${t("tr.llm")}</span><b class="num">${llm.length}</b></div><div class="kpi"><span>${t("tr.cache")}</span><b class="num">${llm.filter(e=>e.attrs?.cached).length}</b></div><div class="kpi"><span>${t("tr.tok")}</span><b class="num">${fmtN(tok)}</b></div><div class="kpi"><span>${t("tr.blk")}</span><b class="num" style="color:var(--red)">${ev.filter(e=>e.status==="blocked").length}</b></div></div>
+  $("#p-trace").innerHTML=pick+note+`<div class="kpis"><div class="kpi"><span>${t("tr.llm")}</span><b class="num">${llm.length}</b></div><div class="kpi"><span>${t("tr.cache")}</span><b class="num">${llm.filter(e=>e.attrs?.cached).length}</b></div><div class="kpi"><span>${t("tr.tok")}</span><b class="num">${fmtN(tok)}</b></div><div class="kpi"><span>${t("tr.blk")}</span><b class="num" style="color:var(--red)">${ev.filter(e=>e.status==="blocked").length}</b></div></div>
    ${Object.values(turns).reverse().slice(0,8).map(es=>{ const t0=Math.min(...es.map(e=>Date.parse(e.ts_start))), t1=Math.max(...es.map(e=>Date.parse(e.ts_end))), span=Math.max(1,t1-t0);
      const q=es.find(e=>e.kind==="user_msg"); const shown=es.filter(e=>!["user_msg","response"].includes(e.kind)).sort((a,b)=>Date.parse(a.ts_start)-Date.parse(b.ts_start)).slice(0,40);
      return `<div class="tturn"><div class="th">${ic("user")}<span class="q">${esc(q?.input_digest||uiTitle(es))}</span><span class="num muted">${(span/1000).toFixed(1)}s</span></div><div class="wf">${shown.map(e=>{ const s=stepInfo(e), st=Date.parse(e.ts_start)-t0, du=Date.parse(e.ts_end)-Date.parse(e.ts_start);
-       return `<div class="wfr"><span class="nm" title="${esc(s.label)}">${esc(s.label)}</span><div class="lane"><i style="left:${100*st/span}%;width:${Math.max(.6,100*du/span)}%;background:${col(e)}"></i></div><span class="ms">${fmtMs(du)}</span></div>`; }).join("")}</div></div>`; }).join("")}`;
+       return `<div class="wfr"><span class="nm" title="${esc(s.label)}">${esc(s.label)}</span><div class="lane"><i style="left:${100*st/span}%;width:${Math.max(.6,100*du/span)}%;background:${col(e)}"></i></div><span class="ms">${fmtMs(du)}</span></div>`; }).join("")}</div></div>`; }).join("")}`; bind();
 }
 
 /* ================================================================ evals */
@@ -585,7 +601,7 @@ let sessionPromise=null;
 async function startSession(silent){
   if(sessionPromise&&silent) return sessionPromise;
   sessionPromise=(async()=>{
-    const r=await api("/api/session",{}); S={...S,sid:r.session_id,cards:[],dec:{},drafts:[],draftState:{},sel:null,results:null,view:"list",profile:null,req:null};
+    const r=await api("/api/session",{}); S={...S,sid:r.session_id,cards:[],dec:{},drafts:[],draftState:{},sel:null,results:null,view:"list",profile:r.profile||null,req:null,traceSid:null};
     $("#thread").innerHTML=""; pinLayer.clearLayers(); routeLayer.clearLayers(); $("#routecard").classList.remove("on"); $("#mapchip").style.display="none"; renderReq(null); density.setDim(false);
     const w=addAgent(welcome()); w.dataset.welcome="1";
     renderSugs(); renderList(); renderMsgs(); renderMem(); renderTabs(); refreshStatus();

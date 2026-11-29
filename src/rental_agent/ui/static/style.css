@@ -476,3 +476,8 @@ body.at-cta #veil{opacity:0}
 .final{position:relative;isolation:isolate}
 .final:before{content:"";position:absolute;left:50%;top:14%;width:min(900px,96vw);height:46%;transform:translateX(-50%);z-index:-1;pointer-events:none;
   background:radial-gradient(closest-side,rgba(245,243,238,.94),rgba(245,243,238,.7) 55%,rgba(245,243,238,0))}
+
+/* run panel: session picker */
+.trpick{display:flex;gap:8px;align-items:center;margin-bottom:10px}.trpick label{font:500 9.5px var(--mono);letter-spacing:.08em;color:var(--ink4);text-transform:uppercase;flex:none}
+.trpick select{flex:1;min-width:0;height:30px;border-radius:8px;border:1px solid var(--line3);background:#fff;font-size:12px;padding:0 8px;color:var(--ink)}
+.trnote{font-size:12px;color:var(--ink3);background:var(--tint);border-radius:8px;padding:7px 10px;margin-bottom:10px}
