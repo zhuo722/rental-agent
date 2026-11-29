@@ -1,4 +1,4 @@
-"""The single entry point for Gemini calls.
+"""The single entry point for LLM calls (Gemini or DeepSeek, chosen by LLM_PROVIDER).
 
 Every LLM call in the project goes through `generate()`, which gives us:
   * structured output validated against a Pydantic schema,
@@ -49,7 +49,20 @@ class LLMResult:
     cached: bool = False
 
 
+def provider() -> str:
+    """gemini | deepseek. Unset: DeepSeek when only DEEPSEEK_API_KEY is configured, else Gemini."""
+    p = (env("LLM_PROVIDER") or "").lower()
+    if p:
+        return p
+    return "deepseek" if env("DEEPSEEK_API_KEY") and not env("GOOGLE_API_KEY") else "gemini"
+
+
 def model_chain(strong: bool = False) -> list[str]:
+    if provider() == "deepseek":
+        chain = [env("DEEPSEEK_MODEL", "deepseek-chat")]
+        if strong and env("DEEPSEEK_MODEL_STRONG"):
+            chain.insert(0, env("DEEPSEEK_MODEL_STRONG"))
+        return list(dict.fromkeys(chain))
     fast = env("GEMINI_MODEL", "gemini-3.5-flash-lite")
     fallback = env("GEMINI_MODEL_FALLBACK", "gemini-3.1-flash-lite")
     chain = [fast, fallback]
@@ -88,7 +101,7 @@ def _cache_write(key: str, rec: dict) -> None:
 
 def generate(task: str, system: str, prompt: str, schema: type[T] | None = None, *, temperature: float = 0.0,
              strong: bool = False, max_retries: int = 4) -> LLMResult:
-    """Call Gemini (or the cache). Raises LLMUnavailable if no answer can be produced."""
+    """Call the configured LLM (or the cache). Raises LLMUnavailable if no answer can be produced."""
     key = _key(task, system, prompt, schema, temperature)
     with trace.span("llm", "llm_call", task) as s:
         rec = None if env("LLM_CACHE", "on") == "off" else _cache_read(key)
@@ -101,24 +114,12 @@ def generate(task: str, system: str, prompt: str, schema: type[T] | None = None,
         if env("LLM_MODE", "live") == "replay":
             s.set(status="degraded", reason="replay mode, not cached")
             raise LLMUnavailable("replay mode and this call was never recorded")
-        from google.genai import types
-        client = _client_get()
-        config = types.GenerateContentConfig(system_instruction=system, temperature=temperature)
-        if schema is not None:
-            config.response_mime_type = "application/json"
-            config.response_schema = schema
+        call = _call_deepseek if provider() == "deepseek" else _call_gemini
         last_err = None
         for model in model_chain(strong):
             for attempt in range(max_retries):
                 try:
-                    resp = client.models.generate_content(model=model, contents=prompt, config=config)
-                    text = resp.text or ""
-                    parsed = resp.parsed if schema is not None else None
-                    if schema is not None and parsed is None:
-                        parsed = schema.model_validate_json(text)
-                    u = resp.usage_metadata
-                    t_in, t_out = (u.prompt_token_count or 0), (u.candidates_token_count or 0) + \
-                        (getattr(u, "thoughts_token_count", 0) or 0)
+                    text, parsed, t_in, t_out = call(model, system, prompt, schema, temperature)
                     with _lock:
                         USAGE["calls"] += 1
                         USAGE["tokens_in"] += t_in
@@ -141,6 +142,8 @@ def generate(task: str, system: str, prompt: str, schema: type[T] | None = None,
                         m = re.search(r"retry(?:Delay)?['\"]?\s*[:=]\s*['\"]?(\d+(?:\.\d+)?)s", msg)
                         time.sleep(min(60, float(m.group(1)) + 1 if m else 4 * 2 ** attempt) + random.random())
                         continue
+                    if getattr(getattr(e, "response", None), "status_code", None) in (401, 402, 403):
+                        break                               # bad key / no balance: retrying won't help
                     if "404" in msg or "NOT_FOUND" in msg or "is not supported" in msg:
                         break                               # model not available: next model
                     if any(c in msg for c in ("500", "503", "UNAVAILABLE", "DEADLINE", "timed out")):
@@ -154,6 +157,53 @@ def generate(task: str, system: str, prompt: str, schema: type[T] | None = None,
         raise LLMUnavailable(f"all models failed: {str(last_err)[:200]}")
 
 
+def _call_gemini(model: str, system: str, prompt: str, schema: type[BaseModel] | None,
+                 temperature: float) -> tuple[str, object, int, int]:
+    from google.genai import types
+    config = types.GenerateContentConfig(system_instruction=system, temperature=temperature)
+    if schema is not None:
+        config.response_mime_type = "application/json"
+        config.response_schema = schema
+    resp = _client_get().models.generate_content(model=model, contents=prompt, config=config)
+    text = resp.text or ""
+    parsed = resp.parsed if schema is not None else None
+    if schema is not None and parsed is None:
+        parsed = schema.model_validate_json(text)
+    u = resp.usage_metadata
+    t_in = u.prompt_token_count or 0
+    t_out = (u.candidates_token_count or 0) + (getattr(u, "thoughts_token_count", 0) or 0)
+    return text, parsed, t_in, t_out
+
+
+_FENCE = re.compile(r"^\s*```(?:json)?\s*|\s*```\s*$")
+
+
+def _call_deepseek(model: str, system: str, prompt: str, schema: type[BaseModel] | None,
+                   temperature: float) -> tuple[str, object, int, int]:
+    """DeepSeek's OpenAI-compatible chat API. It has JSON mode but no schema enforcement, so the
+    schema goes into the system prompt and the answer is validated with Pydantic here."""
+    import httpx
+    key = env("DEEPSEEK_API_KEY")
+    if not key:
+        raise LLMUnavailable("no DEEPSEEK_API_KEY configured")
+    if schema is not None:
+        system = (f"{system}\n\nReply with one JSON object only, no prose, that matches this JSON Schema:\n"
+                  f"{json.dumps(schema.model_json_schema(), ensure_ascii=False)}")
+    body = {"model": model, "temperature": temperature, "stream": False,
+            "messages": [{"role": "system", "content": system}, {"role": "user", "content": prompt}]}
+    if schema is not None:
+        body["response_format"] = {"type": "json_object"}
+    base = env("DEEPSEEK_BASE_URL", "https://api.deepseek.com").rstrip("/")
+    r = httpx.post(f"{base}/chat/completions", json=body, timeout=90,
+                   headers={"Authorization": f"Bearer {key}"})
+    r.raise_for_status()
+    data = r.json()
+    text = data["choices"][0]["message"].get("content") or ""
+    parsed = schema.model_validate_json(_FENCE.sub("", text)) if schema is not None else None
+    u = data.get("usage") or {}
+    return text, parsed, int(u.get("prompt_tokens") or 0), int(u.get("completion_tokens") or 0)
+
+
 def available() -> bool:
     return env("LLM_MODE", "live") == "replay" or bool(env("GOOGLE_API_KEY")) or \
-        env("GOOGLE_GENAI_USE_VERTEXAI", "FALSE").upper() == "TRUE"
+        bool(env("DEEPSEEK_API_KEY")) or env("GOOGLE_GENAI_USE_VERTEXAI", "FALSE").upper() == "TRUE"

@@ -25,3 +25,12 @@ node_modules/
 
 # Packaging output
 *.zip
+
+# Runtime data (tokens, approvals, traces, mock outbox, learned profile)
+state/
+traces/
+outbox/
+memory/
+
+# Editor local history (holds copies of .env)
+.history/

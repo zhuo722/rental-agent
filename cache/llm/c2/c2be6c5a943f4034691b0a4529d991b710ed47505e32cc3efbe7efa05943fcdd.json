@@ -1,0 +1,1 @@
+{"task": "translate_needs:v1", "model": "deepseek-chat", "text": "{\"items\":[{\"phrase\":\"near MRT\",\"amenity_type\":\"mrt\",\"max_walk_min\":null,\"strength\":\"nice\"}]}", "parsed": {"items": [{"phrase": "near MRT", "amenity_type": "mrt", "max_walk_min": null, "strength": "nice"}]}, "tokens_in": 386, "tokens_out": 31}

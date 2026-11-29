@@ -30,9 +30,14 @@ Requires Python 3.11+.
 
 ```bash
 uv venv --python 3.12 && uv pip install -e ".[dev]"      # or: python -m venv .venv && pip install -e ".[dev]"
-cp .env.example .env                                     # add a Gemini API key and a OneMap account
+cp .env.example .env                                     # add a Gemini or DeepSeek API key and a OneMap account
 ./scripts/run_ui.sh                                      # web app on http://127.0.0.1:8000
 ```
+
+To use DeepSeek instead of Gemini, fill in `DEEPSEEK_API_KEY` (and set `LLM_PROVIDER=deepseek` if a
+Gemini key is also present). This covers the web app, the CLI and the evaluations; `adk web` still runs on
+Gemini. Recorded answers in `cache/llm/` are reused whichever provider is set; use `LLM_CACHE=off` to
+force fresh calls.
 
 Without any keys, set `LLM_MODE=replay` to run on the recorded model answers in `cache/llm/` (the
 evaluations and the command-line demos are fully recorded); commute times then come from the cached
