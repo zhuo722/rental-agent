@@ -70,6 +70,34 @@ def part_payload(p: ScorePart, lang: str = "zh") -> dict:
     return d
 
 
+_CN_NUM = {"一": 1, "二": 2, "两": 2, "三": 3, "四": 4, "五": 5, "六": 6, "七": 7, "八": 8, "九": 9, "十": 10}
+_EN_NUM = {"one": 1, "two": 2, "three": 3, "four": 4, "five": 5, "six": 6, "seven": 7, "eight": 8, "nine": 9, "ten": 10}
+_EN_ORD = {"first": 1, "second": 2, "third": 3, "fourth": 4, "fifth": 5, "sixth": 6, "seventh": 7, "eighth": 8,
+           "ninth": 9, "tenth": 10}
+_NUM = r"(\d+|[一二两三四五六七八九十]|one|two|three|four|five|six|seven|eight|nine|ten)"
+
+
+def _num(tok: str) -> int:
+    return int(tok) if tok.isdigit() else _CN_NUM.get(tok) or _EN_NUM.get(tok, 0)
+
+
+def mentioned_numbers(msg: str) -> set[int]:
+    """Listing positions a message refers to: "1 3", "#2", "第二套", "前三套", "first three", "top 5", "2-4"."""
+    low, nums = msg.lower(), set()
+    for m in re.finditer(r"(?:前|头|first|top)\s*" + _NUM, low):
+        nums.update(range(1, _num(m[1]) + 1))
+    for m in re.finditer(r"(\d+)\s*(?:-|~|到|至|to)\s*(\d+)", low):
+        a, b = int(m[1]), int(m[2])
+        if a <= b <= a + 20:
+            nums.update(range(a, b + 1))
+    nums.update(int(d) for d in re.findall(r"\d+", low))
+    nums.update(_CN_NUM[c] for c in re.findall(r"第\s*([一二两三四五六七八九十])", low))
+    nums.update(_CN_NUM[c] for c in re.findall(r"([一二两三四五六七八九十])\s*(?:号|套)", low))
+    nums.update(_EN_ORD[w] for w in re.findall(r"\b(" + "|".join(_EN_ORD) + r")\b", low))
+    nums.update(_EN_NUM[w] for w in re.findall(r"(?:#|no\.?|number|listing)\s*(" + "|".join(_EN_NUM) + r")\b", low))
+    return nums
+
+
 def profile_payload(p: PreferenceProfile, lang: str = "zh") -> dict:
     d = p.model_dump(mode="json")
     en = i18n.is_en(lang)
@@ -345,7 +373,7 @@ class ChatAgent:
         lang = self.lang
         if not self.session.result:
             return Reply(t("no_results", lang), "info")
-        ids = self._resolve_refs(refs) or list(self.session.kept)
+        ids = self._grounded_refs(refs, msg) or list(self.session.kept)
         if not ids:
             return Reply(t("contact_which", lang), "info")
         newly = [i for i in ids if i not in self.session.kept]
@@ -492,7 +520,7 @@ class ChatAgent:
 
     def on_feedback(self, msg: str, refs: list[str]) -> Reply:
         lang = self.lang
-        ids = self._resolve_refs(refs)
+        ids = self._grounded_refs(refs, msg)
         events = [FeedbackEvent(session_id=self.session_id, listing_id=ids[0] if ids else None, kind="statement", text=msg)]
         if ids and re.search(r"其实是单间|是单间|是合租|actually a room", msg, re.I):
             from rental_agent.contracts import ExampleRef
@@ -536,6 +564,28 @@ class ChatAgent:
     def _name(self, lid: str) -> str:
         L = self.session.listings.get(lid)
         return (L.building or L.title) if L else lid
+
+    def _grounded_refs(self, refs: list[str], msg: str) -> list[str]:
+        """Resolve listing refs, keeping only those the message itself points to (by number, ordinal,
+        range or name). The intent model sometimes lists every shown listing for a message like
+        "contact the ones I kept"; acting on those would mark listings as kept that the user never chose."""
+        recs = self.session.result.recommendations if self.session.result else []
+        nums, low = mentioned_numbers(msg), msg.lower()
+        index = {r.listing_id: n for n, r in enumerate(recs, 1)}
+        out, dropped = [], []
+        for ref in refs:
+            ids = self._resolve_refs([ref])
+            if not ids:
+                continue
+            lid = ids[0]
+            name = self._name(lid).lower()
+            if index.get(lid) in nums or (name and name in low) or (ref.strip("# ").lower() in low and not ref.strip("# ").isdigit()):
+                out.append(lid)
+            else:
+                dropped.append(ref)
+        if dropped:
+            trace.event("orchestrator", "step", "refs_grounding", output=f"dropped refs not in the message: {dropped}")
+        return list(dict.fromkeys(out))
 
     def _resolve_refs(self, refs: list[str]) -> list[str]:
         recs = self.session.result.recommendations if self.session.result else []
